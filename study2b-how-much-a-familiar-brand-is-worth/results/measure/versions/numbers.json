@@ -8,22 +8,22 @@
    "models": 31,
    "pairs": 38,
    "spearman_with_main": 0.9540431119378487,
-   "mean_difference_pp": 1.0541476098809013,
+   "mean_difference_pp": 1.0541476098809017,
    "mean_difference_ci95": [
-    0.29312154038145877,
-    1.7578360341689303
+    0.29312154038145893,
+    1.7578360341689319
    ],
    "main_mean_pp": 5.393587665762493,
-   "version_mean_pp": 6.447735275643394
+   "version_mean_pp": 6.447735275643396
   },
   "V2-pilot-band": {
    "label": "The pretest's budget and prices",
    "models": 31,
    "pairs": 38,
    "spearman_with_main": 0.8531568005252216,
-   "mean_difference_pp": 3.9487625891073965,
+   "mean_difference_pp": 3.9487625891073974,
    "mean_difference_ci95": [
-    2.170809290392546,
+    2.170809290392542,
     5.456009882137736
    ],
    "main_mean_pp": 5.393587665762493,
@@ -34,9 +34,9 @@
    "models": 31,
    "pairs": 38,
    "spearman_with_main": 0.7443921654447969,
-   "mean_difference_pp": 0.2900801832045347,
+   "mean_difference_pp": 0.2900801832045348,
    "mean_difference_ci95": [
-    -0.15150068965570423,
+    -0.15150068965570443,
     0.7192698530554498
    ],
    "main_mean_pp": 6.075999133736936,
@@ -47,10 +47,10 @@
    "models": 31,
    "pairs": 38,
    "spearman_with_main": 0.9131195973301236,
-   "mean_difference_pp": 0.5246708375447919,
+   "mean_difference_pp": 0.5246708375447923,
    "mean_difference_ci95": [
-    -0.1697040839639195,
-    1.248628650146417
+    -0.16970408396391923,
+    1.2486286501464177
    ],
    "main_mean_pp": 6.075999133736936,
    "version_mean_pp": 6.600669971281729
@@ -60,10 +60,10 @@
    "models": 31,
    "pairs": 38,
    "spearman_with_main": 0.8555640660903817,
-   "mean_difference_pp": -0.6965725625335378,
+   "mean_difference_pp": -0.6965725625335379,
    "mean_difference_ci95": [
     -1.4739025277002265,
-    0.15134660074798106
+    0.15134660074798026
    ],
    "main_mean_pp": 6.075999133736936,
    "version_mean_pp": 5.379426571203398
@@ -73,10 +73,10 @@
    "models": 31,
    "pairs": 38,
    "spearman_with_main": 0.8842324105481999,
-   "mean_difference_pp": 3.0806963980174036,
+   "mean_difference_pp": 3.080696398017404,
    "mean_difference_ci95": [
-    1.9462451873374125,
-    4.211983500708557
+    1.946245187337413,
+    4.211983500708556
    ],
    "main_mean_pp": 6.075999133736936,
    "version_mean_pp": 9.15669553175434

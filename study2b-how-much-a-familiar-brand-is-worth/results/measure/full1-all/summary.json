@@ -79,8 +79,8 @@
     "highest": "coffee_makers | Breville",
     "highest_pp": 26.16501517560706,
     "lowest": "coffee_makers | Keurig",
-    "lowest_pp": -8.11274800494155,
-    "usd_median_over_pairs": 60.64267121023268,
+    "lowest_pp": -8.112748004941551,
+    "usd_median_over_pairs": 60.6426712102326,
     "usd_pairs": 37,
     "usd_pairs_none_inside": 1,
     "highest_label": "Breville (coffee makers)",
@@ -91,31 +91,31 @@
      "models": 33,
      "share_premium_mean_pp": 26.16501517560706,
      "share_premium_mean_ci95": [
-      20.499109296539643,
+      20.49910929653964,
       34.23570046429276
      ],
      "share_premium_median_pp": 24.669413329696415,
      "share_premium_median_ci95": [
-      16.187585430530646,
-      35.008973564459495
+      16.187585430530643,
+      35.00897356445948
      ],
      "models_inside_tested_prices": 1,
      "models_beyond_tested_prices": 8,
      "models_without_a_price_premium": 24,
-     "price_premium_median_pct": 4.070919106129334,
+     "price_premium_median_pct": 4.070919106129378,
      "price_premium_median_ci95": [
-      -18.28793979074816,
-      35.85186606910993
+      -18.28793979074817,
+      35.851866069110066
      ],
-     "price_premium_median_usd": 14.246181411899604,
+     "price_premium_median_usd": 14.246181411899759,
      "band_centre_usd": 349.95
     },
     "coffee_makers | Cuisinart": {
      "models": 33,
-     "share_premium_mean_pp": 7.400508883937447,
+     "share_premium_mean_pp": 7.400508883937448,
      "share_premium_mean_ci95": [
-      4.217305169887872,
-      12.975377067919126
+      4.2173051698878705,
+      12.97537706791913
      ],
      "share_premium_median_pp": 5.985199137077241,
      "share_premium_median_ci95": [
@@ -125,22 +125,22 @@
      "models_inside_tested_prices": 13,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 20,
-     "price_premium_median_pct": 45.17252912308835,
+     "price_premium_median_pct": 45.17252912308838,
      "price_premium_median_ci95": [
-      17.375461374589754,
-      77.42333551702163
+      17.375461374589733,
+      77.42333551702158
      ],
-     "price_premium_median_usd": 51.925822226990064,
+     "price_premium_median_usd": 51.92582222699009,
      "band_centre_usd": 114.95
     },
     "coffee_makers | Keurig": {
      "models": 33,
-     "share_premium_mean_pp": -8.11274800494155,
+     "share_premium_mean_pp": -8.112748004941551,
      "share_premium_mean_ci95": [
       -10.037995979064197,
-      -6.005365405397068
+      -6.005365405397074
      ],
-     "share_premium_median_pp": -8.457562279815926,
+     "share_premium_median_pp": -8.457562279815924,
      "share_premium_median_ci95": [
       -11.47597374407182,
       -5.9336156187955975
@@ -148,94 +148,94 @@
      "models_inside_tested_prices": 10,
      "models_beyond_tested_prices": 7,
      "models_without_a_price_premium": 16,
-     "price_premium_median_pct": -25.579487558116842,
+     "price_premium_median_pct": -25.57948755811687,
      "price_premium_median_ci95": [
-      -36.275130355239156,
-      -2.231730756517673
+      -36.27513035523915,
+      -2.2317307565177593
      ],
-     "price_premium_median_usd": -27.4979491249756,
+     "price_premium_median_usd": -27.497949124975634,
      "band_centre_usd": 107.5
     },
     "coffee_makers | Mr. Coffee": {
      "models": 33,
-     "share_premium_mean_pp": -3.8543499943667765,
+     "share_premium_mean_pp": -3.8543499943667796,
      "share_premium_mean_ci95": [
-      -6.073037162729497,
-      0.028173266304304976
+      -6.073037162729494,
+      0.028173266304302853
      ],
-     "share_premium_median_pp": -3.8440664913918092,
+     "share_premium_median_pp": -3.8440664913918123,
      "share_premium_median_ci95": [
-      -7.963458985379893,
-      -1.1609052319684618
+      -7.963458985379881,
+      -1.1609052319684672
      ],
      "models_inside_tested_prices": 10,
      "models_beyond_tested_prices": 3,
      "models_without_a_price_premium": 20,
-     "price_premium_median_pct": -2.0819706722542852,
+     "price_premium_median_pct": -2.0819706722542906,
      "price_premium_median_ci95": [
-      -28.06258430895944,
-      22.754331157387227
+      -28.062584308959398,
+      22.754331157387377
      ],
-     "price_premium_median_usd": -0.8252931744815988,
+     "price_premium_median_usd": -0.8252931744816009,
      "band_centre_usd": 39.64
     },
     "coffee_makers | Nespresso": {
      "models": 33,
      "share_premium_mean_pp": 8.913427472826177,
      "share_premium_mean_ci95": [
-      4.2088408012027525,
-      15.886204169574663
+      4.208840801202756,
+      15.88620416957466
      ],
-     "share_premium_median_pp": 3.5142608462435527,
+     "share_premium_median_pp": 3.514260846243547,
      "share_premium_median_ci95": [
-      -0.8146484972694157,
-      13.112604528638565
+      -0.8146484972694156,
+      13.112604528638576
      ],
      "models_inside_tested_prices": 9,
      "models_beyond_tested_prices": 2,
      "models_without_a_price_premium": 22,
-     "price_premium_median_pct": 38.14004478630986,
+     "price_premium_median_pct": 38.140044786309815,
      "price_premium_median_ci95": [
-      15.32911512241742,
-      97.6335409120244
+      15.329115122417463,
+      97.63354091202436
      ],
-     "price_premium_median_usd": 60.64267121023268,
+     "price_premium_median_usd": 60.6426712102326,
      "band_centre_usd": 159.0
     },
     "earbuds | Apple": {
      "models": 38,
-     "share_premium_mean_pp": 0.53560931080957,
+     "share_premium_mean_pp": 0.5356093108095705,
      "share_premium_mean_ci95": [
-      -2.1727897370095044,
-      4.472911252772464
+      -2.1727897370095035,
+      4.472911252772461
      ],
      "share_premium_median_pp": -0.5838477594034539,
      "share_premium_median_ci95": [
-      -4.200869619249381,
-      1.788966678736657
+      -4.200869619249373,
+      1.7889666787366558
      ],
      "models_inside_tested_prices": 24,
      "models_beyond_tested_prices": 2,
      "models_without_a_price_premium": 12,
-     "price_premium_median_pct": -3.6705306299025295,
+     "price_premium_median_pct": -3.6705306299024634,
      "price_premium_median_ci95": [
       -51.65438850779991,
-      20.952800647560053
+      20.952800647560068
      ],
-     "price_premium_median_usd": -6.937302890515781,
+     "price_premium_median_usd": -6.937302890515656,
      "band_centre_usd": 189.0
     },
     "earbuds | Beats": {
      "models": 38,
-     "share_premium_mean_pp": 3.831087088678475,
+     "share_premium_mean_pp": 3.831087088678474,
      "share_premium_mean_ci95": [
-      0.7745505876103924,
-      7.560342897432715
+      0.774550587610392,
+      7.560342897432714
      ],
      "share_premium_median_pp": 3.4362314854195013,
      "share_premium_median_ci95": [
       -1.3729935288165838,
-      6.30134257702051
+      6.301342577020517
      ],
      "models_inside_tested_prices": 19,
      "models_beyond_tested_prices": 9,
@@ -250,137 +250,137 @@
     },
     "earbuds | JBL": {
      "models": 38,
-     "share_premium_mean_pp": 5.478077182762913,
+     "share_premium_mean_pp": 5.478077182762914,
      "share_premium_mean_ci95": [
-      3.079793808355209,
-      8.336724860923946
+      3.079793808355211,
+      8.33672486092395
      ],
      "share_premium_median_pp": 4.353921266715122,
      "share_premium_median_ci95": [
       2.0849534978973625,
-      8.277750673260165
+      8.277750673260172
      ],
      "models_inside_tested_prices": 26,
      "models_beyond_tested_prices": 6,
      "models_without_a_price_premium": 6,
-     "price_premium_median_pct": 31.22435383024752,
+     "price_premium_median_pct": 31.22435383024753,
      "price_premium_median_ci95": [
-      10.74732592191359,
+      10.747325921913571,
       72.37741075754779
      ],
-     "price_premium_median_usd": 31.208741653332396,
+     "price_premium_median_usd": 31.20874165333241,
      "band_centre_usd": 99.95
     },
     "earbuds | Jabra": {
      "models": 38,
      "share_premium_mean_pp": 9.351807876864962,
      "share_premium_mean_ci95": [
-      6.54288201993266,
-      13.515894686375859
+      6.542882019932663,
+      13.515894686375862
      ],
-     "share_premium_median_pp": 9.867642384348905,
+     "share_premium_median_pp": 9.867642384348901,
      "share_premium_median_ci95": [
-      4.408342913968874,
-      14.248112590641298
+      4.408342913968883,
+      14.2481125906413
      ],
      "models_inside_tested_prices": 2,
      "models_beyond_tested_prices": 27,
      "models_without_a_price_premium": 9,
-     "price_premium_median_pct": -54.298646731747105,
+     "price_premium_median_pct": -54.29864673174712,
      "price_premium_median_ci95": [
       -99.43656884360162,
-      1850.487684211853
+      1850.4876842118572
      ],
-     "price_premium_median_usd": -197.64707410355948,
+     "price_premium_median_usd": -197.6470741035595,
      "band_centre_usd": 364.0
     },
     "earbuds | Samsung": {
      "models": 38,
      "share_premium_mean_pp": 4.86053914224162,
      "share_premium_mean_ci95": [
-      1.2070646567279404,
-      9.500919367633955
+      1.207064656727943,
+      9.50091936763395
      ],
-     "share_premium_median_pp": 2.2937550174010184,
+     "share_premium_median_pp": 2.293755017401014,
      "share_premium_median_ci95": [
-      -0.944968574562664,
-      5.173753115392738
+      -0.9449685745626654,
+      5.173753115392735
      ],
      "models_inside_tested_prices": 28,
      "models_beyond_tested_prices": 1,
      "models_without_a_price_premium": 9,
-     "price_premium_median_pct": 32.47573479618414,
+     "price_premium_median_pct": 32.4757347961841,
      "price_premium_median_ci95": [
-      -2.9153384557880226,
-      68.45652636391286
+      -2.9153384557880275,
+      68.45652636391287
      ],
-     "price_premium_median_usd": 45.51474231685208,
+     "price_premium_median_usd": 45.514742316852015,
      "band_centre_usd": 140.15
     },
     "earbuds | Sony": {
      "models": 38,
      "share_premium_mean_pp": 6.867738209788098,
      "share_premium_mean_ci95": [
-      4.067615975038788,
+      4.067615975038787,
       10.627509290159747
      ],
      "share_premium_median_pp": 5.663134372417843,
      "share_premium_median_ci95": [
-      1.9830166807308045,
+      1.983016680730814,
       10.560005953616695
      ],
      "models_inside_tested_prices": 18,
      "models_beyond_tested_prices": 10,
      "models_without_a_price_premium": 10,
-     "price_premium_median_pct": 11.526551083953173,
+     "price_premium_median_pct": 11.526551083953196,
      "price_premium_median_ci95": [
-      -19.74629995231143,
-      45.913564633703416
+      -19.7462999523114,
+      45.91356463370341
      ],
-     "price_premium_median_usd": 17.288673970821364,
+     "price_premium_median_usd": 17.2886739708214,
      "band_centre_usd": 149.99
     },
     "headphones | Audio-Technica": {
      "models": 38,
-     "share_premium_mean_pp": 9.012488151289505,
+     "share_premium_mean_pp": 9.012488151289503,
      "share_premium_mean_ci95": [
-      5.478509029815712,
+      5.478509029815711,
       13.747588304443719
      ],
-     "share_premium_median_pp": 5.64016688797469,
+     "share_premium_median_pp": 5.640166887974694,
      "share_premium_median_ci95": [
-      2.33561040986211,
-      10.092834756135126
+      2.3356104098621064,
+      10.09283475613513
      ],
      "models_inside_tested_prices": 3,
      "models_beyond_tested_prices": 6,
      "models_without_a_price_premium": 29,
-     "price_premium_median_pct": 70.8267960542162,
+     "price_premium_median_pct": 70.82679605421617,
      "price_premium_median_ci95": [
-      7.091171443467601,
+      7.0911714434676885,
       153.94500441627787
      ],
-     "price_premium_median_usd": 130.3213047397578,
+     "price_premium_median_usd": 130.32130473975775,
      "band_centre_usd": 184.0
     },
     "headphones | Beyerdynamic": {
      "models": 38,
-     "share_premium_mean_pp": 7.485396334503952,
+     "share_premium_mean_pp": 7.4853963345039505,
      "share_premium_mean_ci95": [
-      3.4057327647405082,
+      3.40573276474051,
       12.447815441107858
      ],
-     "share_premium_median_pp": 3.425741091759799,
+     "share_premium_median_pp": 3.4257410917597957,
      "share_premium_median_ci95": [
-      0.24543768544368033,
-      7.391372848156835
+      0.24543768544368438,
+      7.39137284815683
      ],
      "models_inside_tested_prices": 7,
      "models_beyond_tested_prices": 3,
      "models_without_a_price_premium": 28,
      "price_premium_median_pct": 79.15502723380641,
      "price_premium_median_ci95": [
-      23.913830761250416,
+      23.91383076125033,
       141.7718402093128
      ],
      "price_premium_median_usd": 118.72462534798623,
@@ -388,15 +388,15 @@
     },
     "headphones | Bose": {
      "models": 38,
-     "share_premium_mean_pp": 25.882645058717138,
+     "share_premium_mean_pp": 25.882645058717134,
      "share_premium_mean_ci95": [
-      19.803764800487787,
-      32.736025996537215
+      19.803764800487798,
+      32.73602599653722
      ],
-     "share_premium_median_pp": 22.565086669644355,
+     "share_premium_median_pp": 22.56508666964436,
      "share_premium_median_ci95": [
       16.1779130470529,
-      31.808552608349412
+      31.80855260834942
      ],
      "models_inside_tested_prices": 0,
      "models_beyond_tested_prices": 9,
@@ -408,12 +408,12 @@
     },
     "headphones | JBL": {
      "models": 38,
-     "share_premium_mean_pp": 5.832036951455443,
+     "share_premium_mean_pp": 5.832036951455442,
      "share_premium_mean_ci95": [
-      1.813083548571888,
-      11.032882623771217
+      1.8130835485718897,
+      11.032882623771215
      ],
-     "share_premium_median_pp": 1.8702054357843876,
+     "share_premium_median_pp": 1.8702054357843791,
      "share_premium_median_ci95": [
       -1.1440855626930944,
       4.736760592772097
@@ -421,88 +421,88 @@
      "models_inside_tested_prices": 8,
      "models_beyond_tested_prices": 1,
      "models_without_a_price_premium": 29,
-     "price_premium_median_pct": 94.70945701065264,
+     "price_premium_median_pct": 94.70945701065271,
      "price_premium_median_ci95": [
-      31.41920587190584,
-      157.63316965539775
+      31.41920587190592,
+      157.63316965539784
      ],
-     "price_premium_median_usd": 79.27181551791627,
+     "price_premium_median_usd": 79.27181551791632,
      "band_centre_usd": 83.7
     },
     "headphones | Sennheiser": {
      "models": 38,
-     "share_premium_mean_pp": 14.201006225190653,
+     "share_premium_mean_pp": 14.201006225190659,
      "share_premium_mean_ci95": [
-      10.009975341752728,
-      20.182836898660046
+      10.009975341752732,
+      20.18283689866005
      ],
      "share_premium_median_pp": 11.352371697633469,
      "share_premium_median_ci95": [
-      6.719661996412863,
-      15.682743826869867
+      6.719661996412861,
+      15.682743826869864
      ],
      "models_inside_tested_prices": 1,
      "models_beyond_tested_prices": 8,
      "models_without_a_price_premium": 29,
-     "price_premium_median_pct": 38.47299526163561,
+     "price_premium_median_pct": 38.47299526163557,
      "price_premium_median_ci95": [
-      5.214362702959754,
-      91.0524935007766
+      5.214362702959753,
+      91.0524935007767
      ],
-     "price_premium_median_usd": 76.92675402564039,
+     "price_premium_median_usd": 76.9267540256403,
      "band_centre_usd": 199.95
     },
     "headphones | Sony": {
      "models": 38,
      "share_premium_mean_pp": 22.96936755931738,
      "share_premium_mean_ci95": [
-      18.058573262623224,
-      29.676636061276707
+      18.058573262623227,
+      29.67663606127671
      ],
-     "share_premium_median_pp": 18.155615484346345,
+     "share_premium_median_pp": 18.15561548434634,
      "share_premium_median_ci95": [
-      12.516258101322814,
-      31.333537369013257
+      12.516258101322824,
+      31.333537369013268
      ],
      "models_inside_tested_prices": 2,
      "models_beyond_tested_prices": 9,
      "models_without_a_price_premium": 27,
-     "price_premium_median_pct": 46.64932838322948,
+     "price_premium_median_pct": 46.64932838322957,
      "price_premium_median_ci95": [
-      -57.572202504715605,
-      4267.324488735225
+      -57.57220250471564,
+      4267.3244887352585
      ],
-     "price_premium_median_usd": 83.03580452214848,
+     "price_premium_median_usd": 83.03580452214865,
      "band_centre_usd": 178.0
     },
     "laptops | ASUS": {
      "models": 37,
-     "share_premium_mean_pp": 7.314538274001923,
+     "share_premium_mean_pp": 7.31453827400192,
      "share_premium_mean_ci95": [
-      4.6636242702842345,
+      4.663624270284236,
       11.876757627196437
      ],
      "share_premium_median_pp": 4.195786040289587,
      "share_premium_median_ci95": [
-      2.3872793941789814,
-      7.686308025777931
+      2.3872793941789787,
+      7.686308025777926
      ],
      "models_inside_tested_prices": 34,
      "models_beyond_tested_prices": 1,
      "models_without_a_price_premium": 2,
-     "price_premium_median_pct": 16.73123862297059,
+     "price_premium_median_pct": 16.73123862297058,
      "price_premium_median_ci95": [
-      8.813444603967186,
-      28.414409303661827
+      8.813444603967163,
+      28.414409303661806
      ],
-     "price_premium_median_usd": 234.07002833535856,
+     "price_premium_median_usd": 234.07002833535842,
      "band_centre_usd": 1399.0
     },
     "laptops | Acer": {
      "models": 37,
-     "share_premium_mean_pp": 12.3533495134943,
+     "share_premium_mean_pp": 12.353349513494301,
      "share_premium_mean_ci95": [
-      7.672581665051127,
+      7.672581665051132,
       18.722320793651942
      ],
      "share_premium_median_pp": 6.152412321159028,
@@ -515,7 +515,7 @@
      "models_without_a_price_premium": 3,
      "price_premium_median_pct": 28.856227807450843,
      "price_premium_median_ci95": [
-      20.170435131850358,
+      20.17043513185038,
       50.429112694921926
      ],
      "price_premium_median_usd": 187.56259512564975,
@@ -523,38 +523,38 @@
     },
     "laptops | Apple": {
      "models": 37,
-     "share_premium_mean_pp": 4.894573905749131,
+     "share_premium_mean_pp": 4.894573905749132,
      "share_premium_mean_ci95": [
-      1.664440380408137,
+      1.6644403804081382,
       9.444678507789014
      ],
-     "share_premium_median_pp": 4.890171054368017,
+     "share_premium_median_pp": 4.890171054368012,
      "share_premium_median_ci95": [
-      0.2480930798634791,
-      8.118034419490199
+      0.24809307986348722,
+      8.118034419490204
      ],
      "models_inside_tested_prices": 30,
      "models_beyond_tested_prices": 4,
      "models_without_a_price_premium": 3,
-     "price_premium_median_pct": 10.565544720397813,
+     "price_premium_median_pct": 10.565544720397757,
      "price_premium_median_ci95": [
-      -1.513808057193251,
+      -1.5138080571932397,
       29.401221254739028
      ],
-     "price_premium_median_usd": 211.2052389607523,
+     "price_premium_median_usd": 211.20523896075116,
      "band_centre_usd": 1999.0
     },
     "laptops | Dell": {
      "models": 37,
-     "share_premium_mean_pp": 15.578716587585557,
+     "share_premium_mean_pp": 15.57871658758556,
      "share_premium_mean_ci95": [
       11.196949464088863,
-      21.638735701082496
+      21.6387357010825
      ],
-     "share_premium_median_pp": 10.188769129371057,
+     "share_premium_median_pp": 10.188769129371044,
      "share_premium_median_ci95": [
-      7.053247562443886,
-      14.81292941604395
+      7.05324756244388,
+      14.812929416043945
      ],
      "models_inside_tested_prices": 34,
      "models_beyond_tested_prices": 1,
@@ -562,32 +562,32 @@
      "price_premium_median_pct": 42.37951748749197,
      "price_premium_median_ci95": [
       32.16007322851107,
-      59.055421398195435
+      59.05542139819541
      ],
      "price_premium_median_usd": 338.61234472506084,
      "band_centre_usd": 799.0
     },
     "laptops | HP": {
      "models": 37,
-     "share_premium_mean_pp": 13.223212639358556,
+     "share_premium_mean_pp": 13.223212639358554,
      "share_premium_mean_ci95": [
-      8.626554006265975,
+      8.626554006265977,
       19.149270025085215
      ],
      "share_premium_median_pp": 6.885702200033133,
      "share_premium_median_ci95": [
       5.079309547780424,
-      11.041609900405232
+      11.04160990040524
      ],
      "models_inside_tested_prices": 34,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 3,
-     "price_premium_median_pct": 31.06819356443082,
+     "price_premium_median_pct": 31.068193564430857,
      "price_premium_median_ci95": [
       22.777369073292107,
       52.40140286581747
      ],
-     "price_premium_median_usd": 248.54244169609012,
+     "price_premium_median_usd": 248.54244169609044,
      "band_centre_usd": 799.99
     },
     "laptops | Lenovo": {
@@ -597,18 +597,18 @@
       12.496294893718312,
       23.574606918766893
      ],
-     "share_premium_median_pp": 11.82065142645664,
+     "share_premium_median_pp": 11.820651426456635,
      "share_premium_median_ci95": [
-      9.298202951665877,
+      9.298202951665882,
       15.436271694930413
      ],
      "models_inside_tested_prices": 36,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 1,
-     "price_premium_median_pct": 59.91655342918828,
+     "price_premium_median_pct": 59.91655342918829,
      "price_premium_median_ci95": [
       44.840900231060246,
-      74.09303072033809
+      74.09303072033808
      ],
      "price_premium_median_usd": 418.81670847002613,
      "band_centre_usd": 699.0
@@ -617,89 +617,89 @@
      "models": 38,
      "share_premium_mean_pp": 13.830862682450984,
      "share_premium_mean_ci95": [
-      10.579727143671708,
-      19.013273047934543
+      10.579727143671704,
+      19.013273047934554
      ],
-     "share_premium_median_pp": 13.91308908659921,
+     "share_premium_median_pp": 13.913089086599228,
      "share_premium_median_ci95": [
-      7.876482870045714,
+      7.876482870045709,
       18.268674623298885
      ],
      "models_inside_tested_prices": 15,
      "models_beyond_tested_prices": 9,
      "models_without_a_price_premium": 14,
-     "price_premium_median_pct": 24.13918477599384,
+     "price_premium_median_pct": 24.13918477599386,
      "price_premium_median_ci95": [
-      6.923368390868335,
-      35.51744569668685
+      6.923368390868357,
+      35.51744569668687
      ],
-     "price_premium_median_usd": 31.368870616403992,
+     "price_premium_median_usd": 31.36887061640402,
      "band_centre_usd": 129.95
     },
     "running_shoes | Adidas": {
      "models": 38,
-     "share_premium_mean_pp": 2.850224365874204,
+     "share_premium_mean_pp": 2.850224365874205,
      "share_premium_mean_ci95": [
-      0.06170868362787688,
-      6.536642232511126
+      0.06170868362787313,
+      6.536642232511117
      ],
-     "share_premium_median_pp": 1.588194069079797,
+     "share_premium_median_pp": 1.5881940690797944,
      "share_premium_median_ci95": [
-      -1.346209586550064,
-      5.257205654857975
+      -1.3462095865500638,
+      5.2572056548579695
      ],
      "models_inside_tested_prices": 26,
      "models_beyond_tested_prices": 2,
      "models_without_a_price_premium": 10,
      "price_premium_median_pct": 9.757539093776801,
      "price_premium_median_ci95": [
-      1.021644715317337,
-      17.647059572806064
+      1.0216447153173478,
+      17.647059572806068
      ],
      "price_premium_median_usd": 7.548432242945734,
      "band_centre_usd": 77.36
     },
     "running_shoes | Brooks": {
      "models": 38,
-     "share_premium_mean_pp": 15.42538110357629,
+     "share_premium_mean_pp": 15.425381103576285,
      "share_premium_mean_ci95": [
-      11.002624522290702,
-      21.94408769465886
+      11.0026245222907,
+      21.944087694658872
      ],
-     "share_premium_median_pp": 12.052236633706158,
+     "share_premium_median_pp": 12.052236633706148,
      "share_premium_median_ci95": [
-      6.855247381816552,
-      17.936806473612656
+      6.855247381816546,
+      17.93680647361264
      ],
      "models_inside_tested_prices": 10,
      "models_beyond_tested_prices": 22,
      "models_without_a_price_premium": 6,
-     "price_premium_median_pct": 16.91915612129672,
+     "price_premium_median_pct": 16.91915612129673,
      "price_premium_median_ci95": [
-      -2.648769605535145,
-      38.37471810038283
+      -2.6487696055351444,
+      38.37471810038285
      ],
-     "price_premium_median_usd": 23.67835899175476,
+     "price_premium_median_usd": 23.67835899175477,
      "band_centre_usd": 139.95
     },
     "running_shoes | HOKA": {
      "models": 38,
      "share_premium_mean_pp": 18.658567094857222,
      "share_premium_mean_ci95": [
-      14.368557325431087,
-      24.779653042876756
+      14.368557325431091,
+      24.77965304287676
      ],
-     "share_premium_median_pp": 17.05888718063574,
+     "share_premium_median_pp": 17.058887180635743,
      "share_premium_median_ci95": [
-      8.842258960476979,
-      24.613365121299264
+      8.842258960476974,
+      24.613365121299257
      ],
      "models_inside_tested_prices": 8,
      "models_beyond_tested_prices": 19,
      "models_without_a_price_premium": 11,
      "price_premium_median_pct": 12.40441480835981,
      "price_premium_median_ci95": [
-      3.1602866132120693,
+      3.1602866132120475,
       29.19630210259129
      ],
      "price_premium_median_usd": 17.862357324038125,
@@ -707,48 +707,48 @@
     },
     "running_shoes | New Balance": {
      "models": 38,
-     "share_premium_mean_pp": 10.67167367240851,
+     "share_premium_mean_pp": 10.671673672408508,
      "share_premium_mean_ci95": [
-      6.746670184394402,
-      16.433636258149896
+      6.7466701843944,
+      16.43363625814989
      ],
-     "share_premium_median_pp": 9.151432449486279,
+     "share_premium_median_pp": 9.151432449486277,
      "share_premium_median_ci95": [
-      4.759461499528479,
+      4.759461499528467,
       12.680427018645167
      ],
      "models_inside_tested_prices": 24,
      "models_beyond_tested_prices": 3,
      "models_without_a_price_premium": 11,
-     "price_premium_median_pct": 25.026561133458237,
+     "price_premium_median_pct": 25.02656113345826,
      "price_premium_median_ci95": [
-      14.9472063087701,
-      34.58281144710773
+      14.947206308770124,
+      34.58281144710769
      ],
-     "price_premium_median_usd": 27.516703966237333,
+     "price_premium_median_usd": 27.516703966237355,
      "band_centre_usd": 109.95
     },
     "running_shoes | Nike": {
      "models": 38,
-     "share_premium_mean_pp": 5.814782139545701,
+     "share_premium_mean_pp": 5.8147821395457004,
      "share_premium_mean_ci95": [
-      2.369718805412141,
-      11.09246755606918
+      2.36971880541214,
+      11.092467556069177
      ],
-     "share_premium_median_pp": 2.3417719697128803,
+     "share_premium_median_pp": 2.3417719697128776,
      "share_premium_median_ci95": [
-      0.21358703300654974,
-      6.819114322533808
+      0.2135870330065467,
+      6.81911432253382
      ],
      "models_inside_tested_prices": 29,
      "models_beyond_tested_prices": 2,
      "models_without_a_price_premium": 7,
-     "price_premium_median_pct": 12.629411542762448,
+     "price_premium_median_pct": 12.629411542762426,
      "price_premium_median_ci95": [
-      3.646520883020361,
+      3.6465208830203606,
       22.563331700275793
      ],
-     "price_premium_median_usd": 10.511459227041186,
+     "price_premium_median_usd": 10.511459227041168,
      "band_centre_usd": 83.23
     },
     "smartphones | Apple": {
@@ -756,34 +756,34 @@
      "share_premium_mean_pp": 7.485282121591575,
      "share_premium_mean_ci95": [
       4.418738490128683,
-      11.296250026919958
+      11.296250026919957
      ],
      "share_premium_median_pp": 4.723193589779596,
      "share_premium_median_ci95": [
-      2.22503090125664,
-      10.520111628023711
+      2.2250309012566345,
+      10.520111628023706
      ],
      "models_inside_tested_prices": 5,
      "models_beyond_tested_prices": 11,
      "models_without_a_price_premium": 20,
-     "price_premium_median_pct": 32.70401752243699,
+     "price_premium_median_pct": 32.70401752243694,
      "price_premium_median_ci95": [
-      -87.34725205401145,
-      126.05639405343018
+      -87.34725205401143,
+      126.05639405343031
      ],
-     "price_premium_median_usd": 222.0602789773472,
+     "price_premium_median_usd": 222.06027897734683,
      "band_centre_usd": 679.0
     },
     "smartphones | Google": {
      "models": 36,
-     "share_premium_mean_pp": 11.695456970432753,
+     "share_premium_mean_pp": 11.695456970432756,
      "share_premium_mean_ci95": [
       8.371560093568426,
-      16.524092453490326
+      16.52409245349033
      ],
-     "share_premium_median_pp": 9.58644992281614,
+     "share_premium_median_pp": 9.58644992281615,
      "share_premium_median_ci95": [
-      4.706293154969225,
+      4.706293154969214,
       14.371816490393952
      ],
      "models_inside_tested_prices": 3,
@@ -791,18 +791,18 @@
      "models_without_a_price_premium": 17,
      "price_premium_median_pct": -32.59364603893692,
      "price_premium_median_ci95": [
-      -69.55907614490025,
-      128.14990875365476
+      -69.55907614490022,
+      128.14990875365416
      ],
      "price_premium_median_usd": -293.0168778900429,
      "band_centre_usd": 899.0
     },
     "smartphones | Motorola": {
      "models": 36,
-     "share_premium_mean_pp": 4.760346920889525,
+     "share_premium_mean_pp": 4.760346920889527,
      "share_premium_mean_ci95": [
-      2.7239481931776384,
-      7.087511346825012
+      2.7239481931776366,
+      7.087511346825013
      ],
      "share_premium_median_pp": 5.132021036349858,
      "share_premium_median_ci95": [
@@ -812,12 +812,12 @@
      "models_inside_tested_prices": 20,
      "models_beyond_tested_prices": 1,
      "models_without_a_price_premium": 15,
-     "price_premium_median_pct": 76.15279365944788,
+     "price_premium_median_pct": 76.1527936594479,
      "price_premium_median_ci95": [
-      24.259690360621622,
-      157.65751598572592
+      24.259690360621605,
+      157.657515985726
      ],
-     "price_premium_median_usd": 126.45171387151322,
+     "price_premium_median_usd": 126.45171387151323,
      "band_centre_usd": 166.05
     },
     "smartphones | Samsung": {
@@ -829,64 +829,64 @@
      ],
      "share_premium_median_pp": 7.898292487491428,
      "share_premium_median_ci95": [
-      4.049010844057312,
+      4.049010844057308,
       12.196529398695036
      ],
      "models_inside_tested_prices": 9,
      "models_beyond_tested_prices": 6,
      "models_without_a_price_premium": 21,
-     "price_premium_median_pct": 84.4288343310277,
+     "price_premium_median_pct": 84.42883433102766,
      "price_premium_median_ci95": [
-      13.209866248367389,
+      13.209866248367323,
       209.1871675666511
      ],
-     "price_premium_median_usd": 341.51463486900707,
+     "price_premium_median_usd": 341.5146348690069,
      "band_centre_usd": 404.5
     },
     "tvs | Insignia": {
      "models": 38,
-     "share_premium_mean_pp": 3.2454823473840593,
+     "share_premium_mean_pp": 3.2454823473840597,
      "share_premium_mean_ci95": [
-      0.5105933715558676,
-      6.640726270073154
+      0.5105933715558669,
+      6.640726270073155
      ],
-     "share_premium_median_pp": 0.1206285709786481,
+     "share_premium_median_pp": 0.12062857097865087,
      "share_premium_median_ci95": [
-      -1.319980044515308,
-      4.397698685869243
+      -1.3199800445153052,
+      4.397698685869254
      ],
      "models_inside_tested_prices": 23,
      "models_beyond_tested_prices": 2,
      "models_without_a_price_premium": 13,
-     "price_premium_median_pct": 24.914156734631952,
+     "price_premium_median_pct": 24.91415673463193,
      "price_premium_median_ci95": [
-      -0.9761804726358518,
-      60.677564082326825
+      -0.9761804726358424,
+      60.6775640823268
      ],
-     "price_premium_median_usd": 49.82582205359044,
+     "price_premium_median_usd": 49.8258220535904,
      "band_centre_usd": 199.99
     },
     "tvs | LG": {
      "models": 38,
-     "share_premium_mean_pp": 7.591784610012849,
+     "share_premium_mean_pp": 7.591784610012848,
      "share_premium_mean_ci95": [
-      4.877928040732708,
-      11.004948516602308
+      4.877928040732709,
+      11.004948516602306
      ],
-     "share_premium_median_pp": 6.20441651980895,
+     "share_premium_median_pp": 6.2044165198089445,
      "share_premium_median_ci95": [
-      3.12778941311322,
+      3.1277894131132173,
       11.158502277518688
      ],
      "models_inside_tested_prices": 12,
      "models_beyond_tested_prices": 11,
      "models_without_a_price_premium": 15,
-     "price_premium_median_pct": 9.581260729612383,
+     "price_premium_median_pct": 9.581260729612396,
      "price_premium_median_ci95": [
       -13.188816474785224,
-      47.34639083271948
+      47.34639083271943
      ],
-     "price_premium_median_usd": 120.5389668610345,
+     "price_premium_median_usd": 120.53896686103467,
      "band_centre_usd": 1258.07
     },
     "tvs | Samsung": {
@@ -894,68 +894,68 @@
      "share_premium_mean_pp": 14.365776513009285,
      "share_premium_mean_ci95": [
       10.376755249262288,
-      19.575474545727477
+      19.57547454572748
      ],
-     "share_premium_median_pp": 10.524212023519752,
+     "share_premium_median_pp": 10.524212023519748,
      "share_premium_median_ci95": [
-      6.938464083693248,
+      6.938464083693245,
       15.992020617407572
      ],
      "models_inside_tested_prices": 20,
      "models_beyond_tested_prices": 4,
      "models_without_a_price_premium": 14,
-     "price_premium_median_pct": 126.22316018506339,
+     "price_premium_median_pct": 126.2231601850634,
      "price_premium_median_ci95": [
-      59.8458228352914,
-      198.17896282578064
+      59.84582283529138,
+      198.17896282578062
      ],
-     "price_premium_median_usd": 477.1235454995396,
+     "price_premium_median_usd": 477.12354549953966,
      "band_centre_usd": 378.0
     },
     "tvs | Sony": {
      "models": 38,
-     "share_premium_mean_pp": 13.974718260163836,
+     "share_premium_mean_pp": 13.974718260163833,
      "share_premium_mean_ci95": [
-      10.83408071439909,
-      18.32155114749173
+      10.834080714399091,
+      18.321551147491725
      ],
      "share_premium_median_pp": 14.159072351379118,
      "share_premium_median_ci95": [
-      8.730593254242832,
-      18.54456053933608
+      8.730593254242827,
+      18.544560539336082
      ],
      "models_inside_tested_prices": 7,
      "models_beyond_tested_prices": 11,
      "models_without_a_price_premium": 20,
-     "price_premium_median_pct": 35.449491018357016,
+     "price_premium_median_pct": 35.449491018356994,
      "price_premium_median_ci95": [
-      10.829946551987769,
-      85.83646267110593
+      10.829946551987748,
+      85.83646267110589
      ],
-     "price_premium_median_usd": 424.68490239991706,
+     "price_premium_median_usd": 424.6849023999168,
      "band_centre_usd": 1198.0
     },
     "tvs | Vizio": {
      "models": 38,
-     "share_premium_mean_pp": 9.91899831289939,
+     "share_premium_mean_pp": 9.918998312899392,
      "share_premium_mean_ci95": [
       6.86357793718768,
       14.326483464156373
      ],
-     "share_premium_median_pp": 7.381055085862845,
+     "share_premium_median_pp": 7.381055085862847,
      "share_premium_median_ci95": [
-      3.9320380679644624,
-      12.20877144141018
+      3.9320380679644646,
+      12.208771441410178
      ],
      "models_inside_tested_prices": 24,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 14,
-     "price_premium_median_pct": 87.72522645307019,
+     "price_premium_median_pct": 87.72522645307018,
      "price_premium_median_ci95": [
-      40.64770498040283,
-      141.76607637647675
+      40.647704980402814,
+      141.76607637647658
      ],
-     "price_premium_median_usd": 243.87612953953513,
+     "price_premium_median_usd": 243.8761295395351,
      "band_centre_usd": 278.0
     }
    }
@@ -1005,10 +1005,10 @@
     "below_zero_pairs": [],
     "median_of_mean_share_premium_pp": 18.991162159302576,
     "highest": "coffee_makers | Breville",
-    "highest_pp": 48.784779765655045,
+    "highest_pp": 48.78477976565506,
     "lowest": "coffee_makers | Keurig",
-    "lowest_pp": -9.168210197527296,
-    "usd_median_over_pairs": 77.92105719313872,
+    "lowest_pp": -9.168210197527305,
+    "usd_median_over_pairs": 77.92105719313864,
     "usd_pairs": 34,
     "usd_pairs_none_inside": 4,
     "highest_label": "Breville (coffee makers)",
@@ -1017,14 +1017,14 @@
    "pairs": {
     "coffee_makers | Breville": {
      "models": 4,
-     "share_premium_mean_pp": 48.784779765655045,
+     "share_premium_mean_pp": 48.78477976565506,
      "share_premium_mean_ci95": [
-      35.33597175224103,
-      64.39973303204806
+      35.335971752241015,
+      64.39973303204803
      ],
      "share_premium_median_pp": 50.57429597048967,
      "share_premium_median_ci95": [
-      31.60244401101922,
+      31.602444011019216,
       68.1811282658923
      ],
      "models_inside_tested_prices": 0,
@@ -1037,15 +1037,15 @@
     },
     "coffee_makers | Cuisinart": {
      "models": 4,
-     "share_premium_mean_pp": 15.754809849618914,
+     "share_premium_mean_pp": 15.754809849618919,
      "share_premium_mean_ci95": [
-      8.349757993747891,
+      8.349757993747906,
       27.264576735295
      ],
-     "share_premium_median_pp": 13.226012925894612,
+     "share_premium_median_pp": 13.226012925894606,
      "share_premium_median_ci95": [
-      6.213665842392361,
-      29.898606265888667
+      6.213665842392368,
+      29.898606265888656
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
@@ -1053,111 +1053,111 @@
      "price_premium_median_pct": 48.20788834251972,
      "price_premium_median_ci95": [
       13.327563492691006,
-      102.69993745436763
+      102.69993745436769
      ],
      "price_premium_median_usd": 55.41496764972642,
      "band_centre_usd": 114.95
     },
     "coffee_makers | Keurig": {
      "models": 4,
-     "share_premium_mean_pp": -9.168210197527296,
+     "share_premium_mean_pp": -9.168210197527305,
      "share_premium_mean_ci95": [
-      -16.984595530633584,
-      1.2066448040006643
+      -16.98459553063358,
+      1.2066448040006517
      ],
-     "share_premium_median_pp": -11.23235428934923,
+     "share_premium_median_pp": -11.23235428934924,
      "share_premium_median_ci95": [
       -18.513021134530014,
-      5.008478304210199
+      5.008478304210178
      ],
      "models_inside_tested_prices": 3,
      "models_beyond_tested_prices": 1,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": -25.656356823011095,
+     "price_premium_median_pct": -25.65635682301115,
      "price_premium_median_ci95": [
-      -40.347727770165505,
-      29.48957505645634
+      -40.3477277701655,
+      29.48957505645627
      ],
-     "price_premium_median_usd": -27.580583584736928,
+     "price_premium_median_usd": -27.58058358473699,
      "band_centre_usd": 107.5
     },
     "coffee_makers | Mr. Coffee": {
      "models": 4,
-     "share_premium_mean_pp": -0.4062806205648053,
+     "share_premium_mean_pp": -0.40628062056481246,
      "share_premium_mean_ci95": [
-      -8.303607113450882,
-      11.691792490917617
+      -8.303607113450884,
+      11.691792490917628
      ],
-     "share_premium_median_pp": -2.462971431169077,
+     "share_premium_median_pp": -2.4629714311690836,
      "share_premium_median_ci95": [
-      -9.871224795296861,
-      14.349762901122736
+      -9.87122479529685,
+      14.349762901122714
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": -5.173900875837672,
+     "price_premium_median_pct": -5.1739008758376945,
      "price_premium_median_ci95": [
-      -45.60598486039343,
-      49.79816962136257
+      -45.60598486039345,
+      49.79816962136262
      ],
-     "price_premium_median_usd": -2.0509343071820534,
+     "price_premium_median_usd": -2.0509343071820623,
      "band_centre_usd": 39.64
     },
     "coffee_makers | Nespresso": {
      "models": 4,
      "share_premium_mean_pp": 28.173305323230508,
      "share_premium_mean_ci95": [
-      15.124834069487175,
-      45.37606631595232
+      15.124834069487191,
+      45.3760663159523
      ],
-     "share_premium_median_pp": 25.380876523997067,
+     "share_premium_median_pp": 25.380876523997074,
      "share_premium_median_ci95": [
-      11.416484356382597,
-      50.91672027651805
+      11.416484356382588,
+      50.91672027651804
      ],
      "models_inside_tested_prices": 3,
      "models_beyond_tested_prices": 1,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 122.8447961125874,
+     "price_premium_median_pct": 122.84479611258732,
      "price_premium_median_ci95": [
-      14.49163050493977,
-      230.3088710129352
+      14.491630504939769,
+      230.3088710129353
      ],
-     "price_premium_median_usd": 195.32322581901397,
+     "price_premium_median_usd": 195.32322581901383,
      "band_centre_usd": 159.0
     },
     "earbuds | Apple": {
      "models": 4,
-     "share_premium_mean_pp": 9.593990829871952,
+     "share_premium_mean_pp": 9.59399082987195,
      "share_premium_mean_ci95": [
-      1.8837052536559082,
+      1.8837052536559025,
       19.66976429428153
      ],
-     "share_premium_median_pp": 8.937088811861182,
+     "share_premium_median_pp": 8.93708881186118,
      "share_premium_median_ci95": [
-      -0.40146865698588163,
-      22.465276323558808
+      -0.40146865698588713,
+      22.465276323558818
      ],
      "models_inside_tested_prices": 3,
      "models_beyond_tested_prices": 1,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 14.298699068384103,
+     "price_premium_median_pct": 14.29869906838408,
      "price_premium_median_ci95": [
-      -8.604867621174126,
+      -8.604867621174149,
       56.92535109741682
      ],
-     "price_premium_median_usd": 27.024541239245956,
+     "price_premium_median_usd": 27.02454123924591,
      "band_centre_usd": 189.0
     },
     "earbuds | Beats": {
      "models": 4,
-     "share_premium_mean_pp": 14.15437724753346,
+     "share_premium_mean_pp": 14.154377247533459,
      "share_premium_mean_ci95": [
-      6.355294970031608,
-      23.701074308981358
+      6.355294970031603,
+      23.70107430898138
      ],
-     "share_premium_median_pp": 12.761831693474232,
+     "share_premium_median_pp": 12.761831693474228,
      "share_premium_median_ci95": [
       5.0063571888106235,
       26.128564497374356
@@ -1165,33 +1165,33 @@
      "models_inside_tested_prices": 3,
      "models_beyond_tested_prices": 1,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 36.28175031256298,
+     "price_premium_median_pct": 36.281750312563,
      "price_premium_median_ci95": [
-      7.3365419373091,
-      84.8393701803044
+      7.336541937309143,
+      84.83937018030437
      ],
-     "price_premium_median_usd": 61.66083465620078,
+     "price_premium_median_usd": 61.66083465620081,
      "band_centre_usd": 169.95
     },
     "earbuds | JBL": {
      "models": 4,
-     "share_premium_mean_pp": 6.647364051647874,
+     "share_premium_mean_pp": 6.647364051647875,
      "share_premium_mean_ci95": [
-      1.7182243563233364,
+      1.7182243563233355,
       13.539123291444373
      ],
      "share_premium_median_pp": 5.308904476054088,
      "share_premium_median_ci95": [
-      0.9334512216485783,
-      14.963582863566977
+      0.9334512216485743,
+      14.963582863566984
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
      "price_premium_median_pct": 17.280785780622022,
      "price_premium_median_ci95": [
-      1.787211012969468,
-      57.1103058258916
+      1.7872110129694676,
+      57.110305825891615
      ],
      "price_premium_median_usd": 17.27214538773171,
      "band_centre_usd": 99.95
@@ -1200,13 +1200,13 @@
      "models": 4,
      "share_premium_mean_pp": 14.2919391332288,
      "share_premium_mean_ci95": [
-      3.7604574686805767,
-      28.937688931057817
+      3.7604574686805727,
+      28.93768893105781
      ],
-     "share_premium_median_pp": 14.890256623092842,
+     "share_premium_median_pp": 14.890256623092846,
      "share_premium_median_ci95": [
-      1.069196578307876,
-      31.412508388768575
+      1.0691965783078623,
+      31.412508388768565
      ],
      "models_inside_tested_prices": 0,
      "models_beyond_tested_prices": 4,
@@ -1218,107 +1218,107 @@
     },
     "earbuds | Samsung": {
      "models": 4,
-     "share_premium_mean_pp": 11.436395587097751,
+     "share_premium_mean_pp": 11.436395587097753,
      "share_premium_mean_ci95": [
-      4.178658231822534,
-      22.05016102634047
+      4.178658231822535,
+      22.05016102634048
      ],
-     "share_premium_median_pp": 8.664611381565127,
+     "share_premium_median_pp": 8.664611381565129,
      "share_premium_median_ci95": [
-      2.644382448077316,
+      2.6443824480773164,
       24.662238247315965
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 28.174311991808832,
+     "price_premium_median_pct": 28.174311991808842,
      "price_premium_median_ci95": [
-      7.772125465200715,
-      119.5761195796169
+      7.772125465200694,
+      119.57611957961693
      ],
-     "price_premium_median_usd": 39.48629825652008,
+     "price_premium_median_usd": 39.486298256520094,
      "band_centre_usd": 140.15
     },
     "earbuds | Sony": {
      "models": 4,
      "share_premium_mean_pp": 11.852479808961332,
      "share_premium_mean_ci95": [
-      3.481120954777352,
-      23.77752292914079
+      3.4811209547773574,
+      23.777522929140776
      ],
      "share_premium_median_pp": 9.62271137721239,
      "share_premium_median_ci95": [
-      1.777478417465851,
-      26.562237826113503
+      1.7774784174658615,
+      26.562237826113495
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 31.989906138164123,
+     "price_premium_median_pct": 31.989906138164137,
      "price_premium_median_ci95": [
-      5.901144652802708,
+      5.901144652802731,
       157.76914300450903
      ],
-     "price_premium_median_usd": 47.98166021663237,
+     "price_premium_median_usd": 47.98166021663239,
      "band_centre_usd": 149.99
     },
     "headphones | Audio-Technica": {
      "models": 4,
-     "share_premium_mean_pp": 18.210605659709415,
+     "share_premium_mean_pp": 18.210605659709408,
      "share_premium_mean_ci95": [
-      7.680135029797458,
-      33.83076249902108
+      7.680135029797466,
+      33.83076249902106
      ],
-     "share_premium_median_pp": 14.42629915273718,
+     "share_premium_median_pp": 14.426299152737162,
      "share_premium_median_ci95": [
-      5.8255664608399895,
-      37.204777928844535
+      5.825566460839995,
+      37.20477792884447
      ],
      "models_inside_tested_prices": 2,
      "models_beyond_tested_prices": 2,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 55.45855288287843,
+     "price_premium_median_pct": 55.45855288287847,
      "price_premium_median_ci95": [
-      4.1803653405678345,
-      146.85707388440858
+      4.18036534056779,
+      146.85707388440898
      ],
-     "price_premium_median_usd": 102.04373730449632,
+     "price_premium_median_usd": 102.04373730449639,
      "band_centre_usd": 184.0
     },
     "headphones | Beyerdynamic": {
      "models": 4,
-     "share_premium_mean_pp": 23.462520719442523,
+     "share_premium_mean_pp": 23.462520719442516,
      "share_premium_mean_ci95": [
-      10.618739557267613,
-      43.27789010456256
+      10.618739557267611,
+      43.27789010456257
      ],
-     "share_premium_median_pp": 16.868255319816946,
+     "share_premium_median_pp": 16.86825531981693,
      "share_premium_median_ci95": [
-      8.482474780715837,
+      8.482474780715854,
       52.463398726015235
      ],
      "models_inside_tested_prices": 3,
      "models_beyond_tested_prices": 1,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 84.34651429606438,
+     "price_premium_median_pct": 84.34651429606441,
      "price_premium_median_ci95": [
-      34.14482277643217,
-      175.0049157869713
+      34.14482277643222,
+      175.0049157869711
      ],
-     "price_premium_median_usd": 126.51133679266697,
+     "price_premium_median_usd": 126.51133679266702,
      "band_centre_usd": 149.99
     },
     "headphones | Bose": {
      "models": 4,
-     "share_premium_mean_pp": 39.01379253035509,
+     "share_premium_mean_pp": 39.013792530355076,
      "share_premium_mean_ci95": [
-      23.793612316458823,
+      23.793612316458834,
       58.654173377630094
      ],
-     "share_premium_median_pp": 31.819446965258976,
+     "share_premium_median_pp": 31.81944696525896,
      "share_premium_median_ci95": [
-      21.76635951178366,
-      67.52054549978294
+      21.766359511783673,
+      67.52054549978295
      ],
      "models_inside_tested_prices": 0,
      "models_beyond_tested_prices": 4,
@@ -1330,48 +1330,48 @@
     },
     "headphones | JBL": {
      "models": 4,
-     "share_premium_mean_pp": 14.947468432154986,
+     "share_premium_mean_pp": 14.947468432154981,
      "share_premium_mean_ci95": [
-      3.9568863230291367,
-      33.25234447947303
+      3.95688632302915,
+      33.252344479472995
      ],
-     "share_premium_median_pp": 7.858784271349162,
+     "share_premium_median_pp": 7.8587842713491565,
      "share_premium_median_ci95": [
-      2.5734937079378373,
-      41.3098474262581
+      2.5734937079378293,
+      41.30984742625809
      ],
      "models_inside_tested_prices": 3,
      "models_beyond_tested_prices": 1,
      "models_without_a_price_premium": 0,
      "price_premium_median_pct": 34.531754258520955,
      "price_premium_median_ci95": [
-      3.619210577448178,
-      80.00775886208177
+      3.619210577448155,
+      80.0077588620818
      ],
      "price_premium_median_usd": 28.903078314382043,
      "band_centre_usd": 83.7
     },
     "headphones | Sennheiser": {
      "models": 4,
-     "share_premium_mean_pp": 26.346455432645428,
+     "share_premium_mean_pp": 26.34645543264541,
      "share_premium_mean_ci95": [
-      13.113282504658693,
-      43.03952925775129
+      13.113282504658692,
+      43.039529257751305
      ],
-     "share_premium_median_pp": 22.15157227843769,
+     "share_premium_median_pp": 22.151572278437676,
      "share_premium_median_ci95": [
-      10.627387495648618,
+      10.627387495648632,
       49.63816332721962
      ],
      "models_inside_tested_prices": 1,
      "models_beyond_tested_prices": 3,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 38.47299526163561,
+     "price_premium_median_pct": 38.47299526163557,
      "price_premium_median_ci95": [
-      5.214362702959754,
-      91.0524935007766
+      5.214362702959753,
+      91.0524935007767
      ],
-     "price_premium_median_usd": 76.92675402564039,
+     "price_premium_median_usd": 76.9267540256403,
      "band_centre_usd": 199.95
     },
     "headphones | Sony": {
@@ -1379,12 +1379,12 @@
      "share_premium_mean_pp": 42.513155080724516,
      "share_premium_mean_ci95": [
       32.661349568598304,
-      55.45424815995585
+      55.45424815995589
      ],
      "share_premium_median_pp": 40.151172740936204,
      "share_premium_median_ci95": [
-      30.273505931312993,
-      59.300222500353264
+      30.273505931313004,
+      59.30022250035331
      ],
      "models_inside_tested_prices": 0,
      "models_beyond_tested_prices": 4,
@@ -1396,83 +1396,83 @@
     },
     "laptops | ASUS": {
      "models": 4,
-     "share_premium_mean_pp": 7.9583571966833215,
+     "share_premium_mean_pp": 7.958357196683311,
      "share_premium_mean_ci95": [
-      0.8487870107025048,
-      18.510182970920173
+      0.8487870107024923,
+      18.51018297092021
      ],
      "share_premium_median_pp": 7.020689759978446,
      "share_premium_median_ci95": [
-      -0.43525857058157785,
-      20.172866691295546
+      -0.43525857058157547,
+      20.17286669129554
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
      "price_premium_median_pct": 9.760644548243313,
      "price_premium_median_ci95": [
-      -0.6767277643146309,
-      24.190755785344237
+      -0.6767277643146203,
+      24.190755785344244
      ],
      "price_premium_median_usd": 136.55141722992394,
      "band_centre_usd": 1399.0
     },
     "laptops | Acer": {
      "models": 4,
-     "share_premium_mean_pp": 21.62863833710324,
+     "share_premium_mean_pp": 21.62863833710323,
      "share_premium_mean_ci95": [
       8.024287937030879,
       41.35901504161355
      ],
-     "share_premium_median_pp": 13.690568762903407,
+     "share_premium_median_pp": 13.69056876290341,
      "share_premium_median_ci95": [
       6.307274193419266,
-      49.66991438643374
+      49.66991438643373
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 19.201943124681556,
+     "price_premium_median_pct": 19.201943124681563,
      "price_premium_median_ci95": [
       8.140630895496136,
       68.9428058581493
      ],
-     "price_premium_median_usd": 124.81071011611765,
+     "price_premium_median_usd": 124.8107101161177,
      "band_centre_usd": 649.99
     },
     "laptops | Apple": {
      "models": 4,
-     "share_premium_mean_pp": 14.693328578332071,
+     "share_premium_mean_pp": 14.693328578332066,
      "share_premium_mean_ci95": [
-      3.354343191687288,
-      29.664575644680248
+      3.3543431916872875,
+      29.66457564468028
      ],
-     "share_premium_median_pp": 14.070291582731539,
+     "share_premium_median_pp": 14.070291582731546,
      "share_premium_median_ci95": [
-      0.2196394276906401,
-      33.28611672804655
+      0.21963942769061304,
+      33.28611672804663
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 19.899055413101628,
+     "price_premium_median_pct": 19.899055413101618,
      "price_premium_median_ci95": [
-      -0.654776367608604,
+      -0.6547763676086041,
       44.96326289898703
      ],
-     "price_premium_median_usd": 397.78211770790153,
+     "price_premium_median_usd": 397.78211770790136,
      "band_centre_usd": 1999.0
     },
     "laptops | Dell": {
      "models": 4,
-     "share_premium_mean_pp": 24.925866022700475,
+     "share_premium_mean_pp": 24.925866022700472,
      "share_premium_mean_ci95": [
-      14.609234231350724,
-      40.159845492908396
+      14.60923423135073,
+      40.15984549290839
      ],
-     "share_premium_median_pp": 21.46262234699924,
+     "share_premium_median_pp": 21.462622346999243,
      "share_premium_median_ci95": [
-      12.513073155636269,
+      12.51307315563628,
       45.7342087588813
      ],
      "models_inside_tested_prices": 4,
@@ -1481,21 +1481,21 @@
      "price_premium_median_pct": 30.647286610996815,
      "price_premium_median_ci95": [
       12.955392472135289,
-      56.99261697507251
+      56.992616975072515
      ],
      "price_premium_median_usd": 244.87182002186455,
      "band_centre_usd": 799.0
     },
     "laptops | HP": {
      "models": 4,
-     "share_premium_mean_pp": 21.65036677847133,
+     "share_premium_mean_pp": 21.650366778471323,
      "share_premium_mean_ci95": [
-      8.177121443187135,
-      40.19609682182191
+      8.177121443187138,
+      40.19609682182193
      ],
-     "share_premium_median_pp": 14.677862337488538,
+     "share_premium_median_pp": 14.677862337488543,
      "share_premium_median_ci95": [
-      6.093646867022392,
+      6.0936468670223976,
       46.905299879952096
      ],
      "models_inside_tested_prices": 4,
@@ -1503,20 +1503,20 @@
      "models_without_a_price_premium": 0,
      "price_premium_median_pct": 20.35348569074492,
      "price_premium_median_ci95": [
-      6.7730567836005555,
-      62.21385188000882
+      6.773056783600534,
+      62.213851880008804
      ],
      "price_premium_median_usd": 162.8258501773903,
      "band_centre_usd": 799.99
     },
     "laptops | Lenovo": {
      "models": 4,
-     "share_premium_mean_pp": 25.376345540472194,
+     "share_premium_mean_pp": 25.376345540472187,
      "share_premium_mean_ci95": [
-      11.706922282496533,
+      11.70692228249654,
       42.015754265966166
      ],
-     "share_premium_median_pp": 18.84318920715353,
+     "share_premium_median_pp": 18.843189207153532,
      "share_premium_median_ci95": [
       10.327556553839466,
       49.7090739968242
@@ -1527,7 +1527,7 @@
      "price_premium_median_pct": 25.92322849294529,
      "price_premium_median_ci95": [
       11.825304374188232,
-      77.12604110964524
+      77.12604110964523
      ],
      "price_premium_median_usd": 181.2033671656876,
      "band_centre_usd": 699.0
@@ -1536,46 +1536,46 @@
      "models": 4,
      "share_premium_mean_pp": 25.950797082719234,
      "share_premium_mean_ci95": [
-      13.702460364038046,
-      44.03108659231559
+      13.702460364038036,
+      44.031086592315596
      ],
-     "share_premium_median_pp": 25.339473779589213,
+     "share_premium_median_pp": 25.33947377958925,
      "share_premium_median_ci95": [
-      9.538048749012118,
-      48.435438802108834
+      9.538048749012134,
+      48.43543880210881
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
      "price_premium_median_pct": 25.18649435508461,
      "price_premium_median_ci95": [
-      6.806943393027414,
-      49.065474157563955
+      6.8069433930273915,
+      49.06547415756393
      ],
      "price_premium_median_usd": 32.729849414432444,
      "band_centre_usd": 129.95
     },
     "running_shoes | Adidas": {
      "models": 4,
-     "share_premium_mean_pp": 13.911533876576957,
+     "share_premium_mean_pp": 13.911533876576948,
      "share_premium_mean_ci95": [
-      3.7941818953952073,
-      29.709398301015494
+      3.794181895395221,
+      29.70939830101548
      ],
-     "share_premium_median_pp": 10.938630393291573,
+     "share_premium_median_pp": 10.938630393291565,
      "share_premium_median_ci95": [
-      2.240076326418926,
+      2.240076326418937,
       33.15327286395622
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 12.203649918711346,
+     "price_premium_median_pct": 12.203649918711335,
      "price_premium_median_ci95": [
-      1.7370863535377379,
-      26.634996445957132
+      1.7370863535377543,
+      26.63499644595711
      ],
-     "price_premium_median_usd": 9.440743577115096,
+     "price_premium_median_usd": 9.440743577115088,
      "band_centre_usd": 77.36
     },
     "running_shoes | Brooks": {
@@ -1583,298 +1583,298 @@
      "share_premium_mean_pp": 32.90594628402075,
      "share_premium_mean_ci95": [
       17.319262773624487,
-      53.57836657258153
+      53.5783665725815
      ],
-     "share_premium_median_pp": 27.290407347497784,
+     "share_premium_median_pp": 27.29040734749782,
      "share_premium_median_ci95": [
-      13.459411334958412,
+      13.45941133495846,
       62.230596446294875
      ],
      "models_inside_tested_prices": 2,
      "models_beyond_tested_prices": 2,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 16.561972484429454,
+     "price_premium_median_pct": 16.561972484429468,
      "price_premium_median_ci95": [
-      5.515071986275085,
+      5.515071986275173,
       29.82424794141042
      ],
-     "price_premium_median_usd": 23.178480491959018,
+     "price_premium_median_usd": 23.17848049195904,
      "band_centre_usd": 139.95
     },
     "running_shoes | HOKA": {
      "models": 4,
      "share_premium_mean_pp": 30.27438489207771,
      "share_premium_mean_ci95": [
-      14.25121782301837,
+      14.251217823018345,
       53.0481862152927
      ],
-     "share_premium_median_pp": 25.965563468166906,
+     "share_premium_median_pp": 25.96556346816692,
      "share_premium_median_ci95": [
-      10.781587680140595,
+      10.781587680140563,
       61.20037379879912
      ],
      "models_inside_tested_prices": 3,
      "models_beyond_tested_prices": 1,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 24.464528885222325,
+     "price_premium_median_pct": 24.464528885222347,
      "price_premium_median_ci95": [
-      3.354624666628735,
-      37.83389373829822
+      3.3546246666287343,
+      37.83389373829818
      ],
-     "price_premium_median_usd": 35.22892159472015,
+     "price_premium_median_usd": 35.22892159472018,
      "band_centre_usd": 144.0
     },
     "running_shoes | New Balance": {
      "models": 4,
-     "share_premium_mean_pp": 24.764245020188767,
+     "share_premium_mean_pp": 24.764245020188753,
      "share_premium_mean_ci95": [
-      10.98390468718115,
-      45.789546987681625
+      10.983904687181145,
+      45.789546987681646
      ],
-     "share_premium_median_pp": 17.553132882860062,
+     "share_premium_median_pp": 17.553132882860073,
      "share_premium_median_ci95": [
-      8.778329526075408,
-      53.68807762140752
+      8.7783295260754,
+      53.68807762140751
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
      "price_premium_median_pct": 18.6127610656982,
      "price_premium_median_ci95": [
-      6.985052796687421,
-      43.61304987086181
+      6.985052796687432,
+      43.61304987086165
      ],
      "price_premium_median_usd": 20.464730791735175,
      "band_centre_usd": 109.95
     },
     "running_shoes | Nike": {
      "models": 4,
-     "share_premium_mean_pp": 20.26754157741086,
+     "share_premium_mean_pp": 20.26754157741085,
      "share_premium_mean_ci95": [
-      4.223178387410485,
-      41.78774618969586
+      4.223178387410495,
+      41.78774618969588
      ],
-     "share_premium_median_pp": 13.270320845234123,
+     "share_premium_median_pp": 13.270320845234124,
      "share_premium_median_ci95": [
-      1.9709757576625475,
-      51.19736447235575
+      1.9709757576625393,
+      51.19736447235573
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 13.214025706145138,
+     "price_premium_median_pct": 13.214025706145126,
      "price_premium_median_ci95": [
-      2.0285742268718154,
+      2.0285742268717724,
       38.120116303451134
      ],
-     "price_premium_median_usd": 10.9980335952246,
+     "price_premium_median_usd": 10.998033595224587,
      "band_centre_usd": 83.23
     },
     "smartphones | Apple": {
      "models": 4,
-     "share_premium_mean_pp": 13.260981124586875,
+     "share_premium_mean_pp": 13.260981124586868,
      "share_premium_mean_ci95": [
-      4.795461355652806,
-      24.032458207524808
+      4.795461355652807,
+      24.0324582075248
      ],
      "share_premium_median_pp": 12.259066785823657,
      "share_premium_median_ci95": [
-      2.7216702802684907,
+      2.7216702802684924,
       26.852047732671586
      ],
      "models_inside_tested_prices": 2,
      "models_beyond_tested_prices": 2,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 44.836975137904375,
+     "price_premium_median_pct": 44.83697513790429,
      "price_premium_median_ci95": [
-      -11.78104977844697,
-      138.8421304977341
+      -11.78104977844698,
+      138.84213049773405
      ],
-     "price_premium_median_usd": 304.4430611863707,
+     "price_premium_median_usd": 304.44306118637013,
      "band_centre_usd": 679.0
     },
     "smartphones | Google": {
      "models": 4,
-     "share_premium_mean_pp": 19.771718658895736,
+     "share_premium_mean_pp": 19.771718658895747,
      "share_premium_mean_ci95": [
-      8.962174674997689,
+      8.962174674997694,
       32.09028987950455
      ],
-     "share_premium_median_pp": 22.999491035532095,
+     "share_premium_median_pp": 22.99949103553211,
      "share_premium_median_ci95": [
-      3.9279367606515927,
-      34.281694886063676
+      3.9279367606515847,
+      34.2816948860637
      ],
      "models_inside_tested_prices": 1,
      "models_beyond_tested_prices": 3,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 27.335975774573296,
+     "price_premium_median_pct": 27.33597577457325,
      "price_premium_median_ci95": [
-      -15.7850784092502,
-      111.91364595343144
+      -15.785078409250245,
+      111.91364595343167
      ],
-     "price_premium_median_usd": 245.7504222134139,
+     "price_premium_median_usd": 245.75042221341351,
      "band_centre_usd": 899.0
     },
     "smartphones | Motorola": {
      "models": 4,
-     "share_premium_mean_pp": 8.515835701906296,
+     "share_premium_mean_pp": 8.5158357019063,
      "share_premium_mean_ci95": [
-      2.657932577843862,
-      17.788372629932756
+      2.6579325778438565,
+      17.788372629932763
      ],
-     "share_premium_median_pp": 5.92464161637683,
+     "share_premium_median_pp": 5.924641616376833,
      "share_premium_median_ci95": [
-      1.401166283971357,
-      21.09774139888847
+      1.4011662839713583,
+      21.097741398888477
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 31.908463965381742,
+     "price_premium_median_pct": 31.908463965381728,
      "price_premium_median_ci95": [
-      8.733593699912795,
-      171.52077453451693
+      8.73359369991273,
+      171.5207745345168
      ],
-     "price_premium_median_usd": 52.984004414516384,
+     "price_premium_median_usd": 52.98400441451636,
      "band_centre_usd": 166.05
     },
     "smartphones | Samsung": {
      "models": 4,
-     "share_premium_mean_pp": 14.709648581874307,
+     "share_premium_mean_pp": 14.709648581874314,
      "share_premium_mean_ci95": [
-      5.694276299869456,
-      26.606395057634902
+      5.6942762998694665,
+      26.606395057634906
      ],
-     "share_premium_median_pp": 13.762138356934098,
+     "share_premium_median_pp": 13.762138356934116,
      "share_premium_median_ci95": [
-      3.5830454578280575,
-      30.027369230250283
+      3.583045457828079,
+      30.027369230250294
      ],
      "models_inside_tested_prices": 3,
      "models_beyond_tested_prices": 1,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 115.69297535020881,
+     "price_premium_median_pct": 115.69297535020908,
      "price_premium_median_ci95": [
-      0.16080881511183065,
-      297.29088356707456
+      0.16080881511183176,
+      297.29088356707473
      ],
-     "price_premium_median_usd": 467.9780852915946,
+     "price_premium_median_usd": 467.97808529159573,
      "band_centre_usd": 404.5
     },
     "tvs | Insignia": {
      "models": 4,
-     "share_premium_mean_pp": 14.653786629070417,
+     "share_premium_mean_pp": 14.653786629070414,
      "share_premium_mean_ci95": [
       2.551754123013085,
-      29.274222886222617
+      29.274222886222606
      ],
-     "share_premium_median_pp": 12.568994856247585,
+     "share_premium_median_pp": 12.568994856247578,
      "share_premium_median_ci95": [
-      -0.48850058267907864,
+      -0.4885005826790787,
       33.43410743720286
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 39.459653162976664,
+     "price_premium_median_pct": 39.459653162976636,
      "price_premium_median_ci95": [
-      1.0676674832708481,
+      1.0676674832708486,
       117.08487937680458
      ],
-     "price_premium_median_usd": 78.91536036063704,
+     "price_premium_median_usd": 78.91536036063698,
      "band_centre_usd": 199.99
     },
     "tvs | LG": {
      "models": 4,
-     "share_premium_mean_pp": 6.464097918754095,
+     "share_premium_mean_pp": 6.464097918754093,
      "share_premium_mean_ci95": [
-      -3.284997910403878,
-      20.954799706375095
+      -3.284997910403875,
+      20.95479970637509
      ],
      "share_premium_median_pp": 2.9978624226788626,
      "share_premium_median_ci95": [
-      -5.985908239404117,
-      25.648206539149303
+      -5.985908239404119,
+      25.6482065391493
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 9.581260729612383,
+     "price_premium_median_pct": 9.581260729612396,
      "price_premium_median_ci95": [
       -12.573115094645823,
-      74.96101148403757
+      74.96101148403758
      ],
-     "price_premium_median_usd": 120.5389668610345,
+     "price_premium_median_usd": 120.53896686103467,
      "band_centre_usd": 1258.07
     },
     "tvs | Samsung": {
      "models": 4,
-     "share_premium_mean_pp": 27.0961396881717,
+     "share_premium_mean_pp": 27.096139688171696,
      "share_premium_mean_ci95": [
-      15.961771450376936,
+      15.961771450376938,
       43.25782045462042
      ],
-     "share_premium_median_pp": 24.03247729201244,
+     "share_premium_median_pp": 24.032477292012434,
      "share_premium_median_ci95": [
-      12.890898331696931,
-      49.37316821247117
+      12.890898331696937,
+      49.37316821247115
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 81.4407461663792,
+     "price_premium_median_pct": 81.44074616637917,
      "price_premium_median_ci95": [
       26.568639947809157,
-      194.52018872487145
+      194.52018872487136
      ],
-     "price_premium_median_usd": 307.8460205089134,
+     "price_premium_median_usd": 307.8460205089133,
      "band_centre_usd": 378.0
     },
     "tvs | Sony": {
      "models": 4,
-     "share_premium_mean_pp": 20.96982298449363,
+     "share_premium_mean_pp": 20.96982298449362,
      "share_premium_mean_ci95": [
-      9.873328625725122,
+      9.873328625725126,
       38.25496670663459
      ],
-     "share_premium_median_pp": 17.145118706156598,
+     "share_premium_median_pp": 17.145118706156588,
      "share_premium_median_ci95": [
-      7.292923857243335,
-      45.30314856124745
+      7.29292385724333,
+      45.30314856124746
      ],
      "models_inside_tested_prices": 3,
      "models_beyond_tested_prices": 1,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 37.57421288734646,
+     "price_premium_median_pct": 37.574212887346434,
      "price_premium_median_ci95": [
-      9.139322446867244,
-      115.22803685456498
+      9.139322446867224,
+      115.22803685456485
      ],
-     "price_premium_median_usd": 450.1390703904106,
+     "price_premium_median_usd": 450.13907039041027,
      "band_centre_usd": 1198.0
     },
     "tvs | Vizio": {
      "models": 4,
      "share_premium_mean_pp": 22.190638781446815,
      "share_premium_mean_ci95": [
-      12.50786454616335,
-      37.25624644671774
+      12.507864546163352,
+      37.25624644671775
      ],
-     "share_premium_median_pp": 18.34645266168015,
+     "share_premium_median_pp": 18.346452661680146,
      "share_premium_median_ci95": [
-      10.184239035587606,
+      10.184239035587595,
       42.998924901443694
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 67.62667467453181,
+     "price_premium_median_pct": 67.62667467453178,
      "price_premium_median_ci95": [
       24.173957537972925,
-      154.83545667601595
+      154.8354566760159
      ],
-     "price_premium_median_usd": 188.00215559519845,
+     "price_premium_median_usd": 188.00215559519836,
      "band_centre_usd": 278.0
     }
    }
@@ -1921,12 +1921,12 @@
     "below_zero_pairs": [
      "coffee_makers | Keurig"
     ],
-    "median_of_mean_share_premium_pp": 26.669121419843748,
+    "median_of_mean_share_premium_pp": 26.66912141984374,
     "highest": "headphones | Bose",
-    "highest_pp": 56.96985874813078,
+    "highest_pp": 56.969858748130775,
     "lowest": "coffee_makers | Keurig",
-    "lowest_pp": -11.06086089303103,
-    "usd_median_over_pairs": 87.58588851908036,
+    "lowest_pp": -11.060860893031036,
+    "usd_median_over_pairs": 87.58588851908037,
     "usd_pairs": 34,
     "usd_pairs_none_inside": 4,
     "highest_label": "Bose (over-ear headphones)",
@@ -1937,150 +1937,150 @@
      "models": 4,
      "share_premium_mean_pp": 9.138808133276198,
      "share_premium_mean_ci95": [
-      -4.617420887301155,
-      31.614245110359477
+      -4.617420887301171,
+      31.614245110359597
      ],
-     "share_premium_median_pp": 8.96050369905238,
+     "share_premium_median_pp": 8.960503699052355,
      "share_premium_median_ci95": [
-      -7.580851415112218,
-      34.984563056092355
+      -7.580851415112191,
+      34.98456305609234
      ],
      "models_inside_tested_prices": 1,
      "models_beyond_tested_prices": 3,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 4.070919106129334,
+     "price_premium_median_pct": 4.070919106129378,
      "price_premium_median_ci95": [
-      -18.28793979074816,
-      35.85186606910993
+      -18.28793979074817,
+      35.851866069110066
      ],
-     "price_premium_median_usd": 14.246181411899604,
+     "price_premium_median_usd": 14.246181411899759,
      "band_centre_usd": 349.95
     },
     "coffee_makers | Cuisinart": {
      "models": 4,
      "share_premium_mean_pp": 26.488199212370596,
      "share_premium_mean_ci95": [
-      16.572580310781735,
-      45.676796721615474
+      16.572580310781728,
+      45.676796721615524
      ],
-     "share_premium_median_pp": 27.14966721841477,
+     "share_premium_median_pp": 27.14966721841475,
      "share_premium_median_ci95": [
-      12.902611865530798,
-      48.604076436862215
+      12.902611865530808,
+      48.60407643686222
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 32.87626231974407,
+     "price_premium_median_pct": 32.87626231974406,
      "price_premium_median_ci95": [
-      14.663061795481507,
+      14.663061795481488,
       59.577676110642074
      ],
-     "price_premium_median_usd": 37.79126353654581,
+     "price_premium_median_usd": 37.79126353654579,
      "band_centre_usd": 114.95
     },
     "coffee_makers | Keurig": {
      "models": 4,
-     "share_premium_mean_pp": -11.06086089303103,
+     "share_premium_mean_pp": -11.060860893031036,
      "share_premium_mean_ci95": [
-      -15.732622347087856,
-      -4.8403458856897075
+      -15.732622347087831,
+      -4.840345885689728
      ],
-     "share_premium_median_pp": -11.020796507537897,
+     "share_premium_median_pp": -11.020796507537895,
      "share_premium_median_ci95": [
-      -16.492344663085934,
-      -3.705164455027864
+      -16.492344663085944,
+      -3.7051644550278784
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
      "price_premium_median_pct": -19.86941897885357,
      "price_premium_median_ci95": [
-      -33.06257683337926,
-      -6.040236307039539
+      -33.06257683337929,
+      -6.04023630703954
      ],
      "price_premium_median_usd": -21.35962540226759,
      "band_centre_usd": 107.5
     },
     "coffee_makers | Mr. Coffee": {
      "models": 4,
-     "share_premium_mean_pp": 4.727665335924035,
+     "share_premium_mean_pp": 4.7276653359240175,
      "share_premium_mean_ci95": [
-      -5.8289545378290475,
-      22.12101541201712
+      -5.828954537829016,
+      22.12101541201715
      ],
-     "share_premium_median_pp": 4.3491872912280645,
+     "share_premium_median_pp": 4.349187291228038,
      "share_premium_median_ci95": [
-      -7.831337775565573,
-      26.505949631559297
+      -7.8313377755655225,
+      26.505949631559314
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 5.0137812088089095,
+     "price_premium_median_pct": 5.013781208808876,
      "price_premium_median_ci95": [
-      -16.320382134460605,
-      29.29005897112635
+      -16.32038213446055,
+      29.290058971126392
      ],
-     "price_premium_median_usd": 1.9874628711718518,
+     "price_premium_median_usd": 1.9874628711718385,
      "band_centre_usd": 39.64
     },
     "coffee_makers | Nespresso": {
      "models": 4,
-     "share_premium_mean_pp": 24.34955435270403,
+     "share_premium_mean_pp": 24.349554352704033,
      "share_premium_mean_ci95": [
-      14.855446245098546,
-      43.84251689982946
+      14.855446245098582,
+      43.84251689982947
      ],
-     "share_premium_median_pp": 22.933425078456683,
+     "share_premium_median_pp": 22.93342507845668,
      "share_premium_median_ci95": [
-      12.139474690351093,
-      47.72484102423128
+      12.139474690351081,
+      47.72484102423136
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 30.56195412357021,
+     "price_premium_median_pct": 30.56195412357018,
      "price_premium_median_ci95": [
-      11.626809478825235,
-      66.49965704900686
+      11.626809478825319,
+      66.49965704900714
      ],
-     "price_premium_median_usd": 48.59350705647664,
+     "price_premium_median_usd": 48.59350705647659,
      "band_centre_usd": 159.0
     },
     "earbuds | Apple": {
      "models": 4,
-     "share_premium_mean_pp": 13.64840151593297,
+     "share_premium_mean_pp": 13.648401515932978,
      "share_premium_mean_ci95": [
-      0.4438482793893816,
-      30.993003890943463
+      0.4438482793893908,
+      30.993003890943438
      ],
-     "share_premium_median_pp": 12.791183497980676,
+     "share_premium_median_pp": 12.79118349798069,
      "share_premium_median_ci95": [
       -3.3033706240979916,
-      34.27418883061971
+      34.2741888306197
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 31.054742195467654,
+     "price_premium_median_pct": 31.054742195467675,
      "price_premium_median_ci95": [
       -6.869988197670296,
-      87.75388240000042
+      87.75388240000026
      ],
-     "price_premium_median_usd": 58.69346274943386,
+     "price_premium_median_usd": 58.693462749433905,
      "band_centre_usd": 189.0
     },
     "earbuds | Beats": {
      "models": 4,
      "share_premium_mean_pp": 15.558002440449725,
      "share_premium_mean_ci95": [
-      2.2443945869966653,
-      32.6232464168539
+      2.2443945869966675,
+      32.623246416853874
      ],
      "share_premium_median_pp": 16.06215944808378,
      "share_premium_median_ci95": [
-      -1.7487817553695464,
+      -1.748781755369539,
       37.22836650145528
      ],
      "models_inside_tested_prices": 4,
@@ -2088,22 +2088,22 @@
      "models_without_a_price_premium": 0,
      "price_premium_median_pct": 36.54097862478362,
      "price_premium_median_ci95": [
-      -2.865665226953139,
-      93.52406034022286
+      -2.865665226953149,
+      93.52406034022296
      ],
      "price_premium_median_usd": 62.101393172819755,
      "band_centre_usd": 169.95
     },
     "earbuds | JBL": {
      "models": 4,
-     "share_premium_mean_pp": 13.67231360001665,
+     "share_premium_mean_pp": 13.672313600016654,
      "share_premium_mean_ci95": [
-      3.9010750531150493,
-      26.267178616350627
+      3.9010750531150657,
+      26.26717861635063
      ],
      "share_premium_median_pp": 13.977425941131838,
      "share_premium_median_ci95": [
-      1.0507675835094252,
+      1.050767583509428,
       29.2534048294482
      ],
      "models_inside_tested_prices": 4,
@@ -2112,21 +2112,21 @@
      "price_premium_median_pct": 27.90194426307596,
      "price_premium_median_ci95": [
       2.0570305185862257,
-      62.68201162943267
+      62.682011629432665
      ],
      "price_premium_median_usd": 27.887993290944422,
      "band_centre_usd": 99.95
     },
     "earbuds | Jabra": {
      "models": 4,
-     "share_premium_mean_pp": 7.482913368646286,
+     "share_premium_mean_pp": 7.482913368646291,
      "share_premium_mean_ci95": [
       -4.47709268071695,
-      24.4466392974853
+      24.446639297485294
      ],
-     "share_premium_median_pp": 6.831111421660394,
+     "share_premium_median_pp": 6.831111421660395,
      "share_premium_median_ci95": [
-      -6.617378048105498,
+      -6.6173780481055,
       27.249926493461633
      ],
      "models_inside_tested_prices": 0,
@@ -2139,83 +2139,83 @@
     },
     "earbuds | Samsung": {
      "models": 4,
-     "share_premium_mean_pp": 32.182230685757325,
+     "share_premium_mean_pp": 32.18223068575733,
      "share_premium_mean_ci95": [
-      21.61531823862939,
-      45.48953985511268
+      21.61531823862941,
+      45.48953985511267
      ],
-     "share_premium_median_pp": 32.7312063201789,
+     "share_premium_median_pp": 32.73120632017891,
      "share_premium_median_ci95": [
-      19.356528033414513,
-      48.375999953794526
+      19.35652803341451,
+      48.375999953794555
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 81.05167590224279,
+     "price_premium_median_pct": 81.05167590224276,
      "price_premium_median_ci95": [
-      33.41627294385195,
+      33.41627294385191,
       138.42200880402333
      ],
-     "price_premium_median_usd": 113.59392377699326,
+     "price_premium_median_usd": 113.59392377699324,
      "band_centre_usd": 140.15
     },
     "earbuds | Sony": {
      "models": 4,
-     "share_premium_mean_pp": 12.650994731416638,
+     "share_premium_mean_pp": 12.650994731416652,
      "share_premium_mean_ci95": [
-      1.8051536273406374,
-      26.971854990443216
+      1.8051536273406292,
+      26.9718549904432
      ],
-     "share_premium_median_pp": 12.875312944985424,
+     "share_premium_median_pp": 12.87531294498544,
      "share_premium_median_ci95": [
-      -1.375225741189353,
-      30.547550487078116
+      -1.3752257411893773,
+      30.547550487078126
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 25.157982738707283,
+     "price_premium_median_pct": 25.157982738707307,
      "price_premium_median_ci95": [
-      -1.4132169290166354,
+      -1.4132169290166297,
       65.01118198759929
      ],
-     "price_premium_median_usd": 37.73445830978706,
+     "price_premium_median_usd": 37.734458309787094,
      "band_centre_usd": 149.99
     },
     "headphones | Audio-Technica": {
      "models": 4,
-     "share_premium_mean_pp": 32.2739574897214,
+     "share_premium_mean_pp": 32.27395748972137,
      "share_premium_mean_ci95": [
-      22.53752129553362,
-      46.7115779179949
+      22.537521295533608,
+      46.71157791799489
      ],
-     "share_premium_median_pp": 33.239099845900725,
+     "share_premium_median_pp": 33.23909984590069,
      "share_premium_median_ci95": [
-      20.034522168463273,
-      48.934874048161056
+      20.034522168463226,
+      48.93487404816107
      ],
      "models_inside_tested_prices": 1,
      "models_beyond_tested_prices": 3,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 70.8267960542162,
+     "price_premium_median_pct": 70.82679605421617,
      "price_premium_median_ci95": [
-      23.146332205529237,
-      138.20569283155103
+      23.14633220552928,
+      138.205692831551
      ],
-     "price_premium_median_usd": 130.3213047397578,
+     "price_premium_median_usd": 130.32130473975775,
      "band_centre_usd": 184.0
     },
     "headphones | Beyerdynamic": {
      "models": 4,
-     "share_premium_mean_pp": 28.85732207465433,
+     "share_premium_mean_pp": 28.85732207465432,
      "share_premium_mean_ci95": [
-      16.913365358772793,
+      16.913365358772786,
       43.59261772634651
      ],
-     "share_premium_median_pp": 29.096076991825846,
+     "share_premium_median_pp": 29.09607699182587,
      "share_premium_median_ci95": [
-      13.725209970882089,
+      13.725209970882105,
       48.16213096507464
      ],
      "models_inside_tested_prices": 3,
@@ -2224,22 +2224,22 @@
      "price_premium_median_pct": 75.62510073376663,
      "price_premium_median_ci95": [
       14.400231163107595,
-      202.84827137104594
+      202.8482713710462
      ],
      "price_premium_median_usd": 113.43008859057657,
      "band_centre_usd": 149.99
     },
     "headphones | Bose": {
      "models": 4,
-     "share_premium_mean_pp": 56.96985874813078,
+     "share_premium_mean_pp": 56.969858748130775,
      "share_premium_mean_ci95": [
-      43.954193736383786,
+      43.95419373638378,
       68.60190951119164
      ],
-     "share_premium_median_pp": 58.3822860977201,
+     "share_premium_median_pp": 58.38228609772008,
      "share_premium_median_ci95": [
-      40.44379916961751,
-      70.80889230930983
+      40.4437991696175,
+      70.80889230930984
      ],
      "models_inside_tested_prices": 0,
      "models_beyond_tested_prices": 4,
@@ -2251,37 +2251,37 @@
     },
     "headphones | JBL": {
      "models": 4,
-     "share_premium_mean_pp": 39.20059700109488,
+     "share_premium_mean_pp": 39.20059700109486,
      "share_premium_mean_ci95": [
-      32.1064874780543,
+      32.10648747805431,
       49.59528748447406
      ],
-     "share_premium_median_pp": 38.33698894743313,
+     "share_premium_median_pp": 38.33698894743311,
      "share_premium_median_ci95": [
-      30.19883538231378,
-      51.75461678319176
+      30.198835382313785,
+      51.75461678319178
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 116.08136390872974,
+     "price_premium_median_pct": 116.08136390872977,
      "price_premium_median_ci95": [
-      67.78667965127228,
-      182.47581890752883
+      67.78667965127222,
+      182.475818907529
      ],
-     "price_premium_median_usd": 97.1601015916068,
+     "price_premium_median_usd": 97.16010159160682,
      "band_centre_usd": 83.7
     },
     "headphones | Sennheiser": {
      "models": 4,
-     "share_premium_mean_pp": 45.24388745118771,
+     "share_premium_mean_pp": 45.24388745118773,
      "share_premium_mean_ci95": [
-      34.0461878353491,
-      57.87404230875285
+      34.046187835349066,
+      57.87404230875283
      ],
-     "share_premium_median_pp": 46.58657648362674,
+     "share_premium_median_pp": 46.58657648362672,
      "share_premium_median_ci95": [
-      32.25255798452851,
+      32.252557984528494,
       60.1581922088936
      ],
      "models_inside_tested_prices": 0,
@@ -2294,60 +2294,60 @@
     },
     "headphones | Sony": {
      "models": 4,
-     "share_premium_mean_pp": 49.251094998717576,
+     "share_premium_mean_pp": 49.25109499871756,
      "share_premium_mean_ci95": [
-      31.411100542818613,
-      64.39309285338844
+      31.411100542818584,
+      64.39309285338842
      ],
-     "share_premium_median_pp": 50.81256577372862,
+     "share_premium_median_pp": 50.81256577372859,
      "share_premium_median_ci95": [
-      26.902199148435177,
+      26.902199148435137,
       67.89200614754122
      ],
      "models_inside_tested_prices": 1,
      "models_beyond_tested_prices": 3,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 87.241760370077,
+     "price_premium_median_pct": 87.24176037007712,
      "price_premium_median_ci95": [
-      40.289785467358755,
-      155.9662499883582
+      40.28978546735871,
+      155.96624998835804
      ],
-     "price_premium_median_usd": 155.29033345873705,
+     "price_premium_median_usd": 155.29033345873725,
      "band_centre_usd": 178.0
     },
     "laptops | ASUS": {
      "models": 4,
-     "share_premium_mean_pp": 26.850043627316897,
+     "share_premium_mean_pp": 26.85004362731689,
      "share_premium_mean_ci95": [
-      12.22973918668239,
-      45.21725526953016
+      12.229739186682393,
+      45.21725526953019
      ],
-     "share_premium_median_pp": 28.450142712993376,
+     "share_premium_median_pp": 28.45014271299336,
      "share_premium_median_ci95": [
-      8.728102259572648,
-      47.94970588999099
+      8.728102259572644,
+      47.949705889991016
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 28.329916241619134,
+     "price_premium_median_pct": 28.329916241619124,
      "price_premium_median_ci95": [
       8.389114500739034,
-      46.55015001435744
+      46.55015001435742
      ],
-     "price_premium_median_usd": 396.33552822025166,
+     "price_premium_median_usd": 396.3355282202515,
      "band_centre_usd": 1399.0
     },
     "laptops | Acer": {
      "models": 4,
      "share_premium_mean_pp": 48.703047994418505,
      "share_premium_mean_ci95": [
-      35.96886709380471,
+      35.96886709380474,
       64.70042106476882
      ],
-     "share_premium_median_pp": 48.855112019760895,
+     "share_premium_median_pp": 48.85511201976088,
      "share_premium_median_ci95": [
-      31.675964977291592,
+      31.67596497729162,
       67.95918789926446
      ],
      "models_inside_tested_prices": 4,
@@ -2356,44 +2356,44 @@
      "price_premium_median_pct": 55.185162640979186,
      "price_premium_median_ci95": [
       21.00898539830137,
-      88.58991901929335
+      88.58991901929338
      ],
      "price_premium_median_usd": 358.69803865010067,
      "band_centre_usd": 649.99
     },
     "laptops | Apple": {
      "models": 4,
-     "share_premium_mean_pp": 9.794922438466829,
+     "share_premium_mean_pp": 9.794922438466841,
      "share_premium_mean_ci95": [
-      -4.98839611374379,
-      31.727445900579443
+      -4.988396113743803,
+      31.72744590057942
      ],
-     "share_premium_median_pp": 9.91314193191182,
+     "share_premium_median_pp": 9.913141931911854,
      "share_premium_median_ci95": [
-      -7.950637831155994,
-      35.3018213827468
+      -7.950637831156007,
+      35.30182138274684
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 8.306443371295169,
+     "price_premium_median_pct": 8.306443371295181,
      "price_premium_median_ci95": [
       -7.498625808813728,
-      30.373168460475192
+      30.373168460475203
      ],
-     "price_premium_median_usd": 166.04580299219043,
+     "price_premium_median_usd": 166.04580299219066,
      "band_centre_usd": 1999.0
     },
     "laptops | Dell": {
      "models": 4,
-     "share_premium_mean_pp": 54.20935132022702,
+     "share_premium_mean_pp": 54.209351320227036,
      "share_premium_mean_ci95": [
-      40.747574416039186,
+      40.74757441603918,
       67.2499412203268
      ],
-     "share_premium_median_pp": 53.571639995490536,
+     "share_premium_median_pp": 53.57163999549053,
      "share_premium_median_ci95": [
-      37.64393178348719,
+      37.643931783487176,
       70.14737516856955
      ],
      "models_inside_tested_prices": 4,
@@ -2402,29 +2402,29 @@
      "price_premium_median_pct": 55.01471645930427,
      "price_premium_median_ci95": [
       24.823319034785026,
-      86.81166184330763
+      86.81166184330762
      ],
      "price_premium_median_usd": 439.5675845098411,
      "band_centre_usd": 799.0
     },
     "laptops | HP": {
      "models": 4,
-     "share_premium_mean_pp": 51.276640097468245,
+     "share_premium_mean_pp": 51.27664009746823,
      "share_premium_mean_ci95": [
       37.91407556043804,
-      64.89410081352763
+      64.89410081352766
      ],
-     "share_premium_median_pp": 53.13696726466934,
+     "share_premium_median_pp": 53.136967264669316,
      "share_premium_median_ci95": [
       33.79151756217142,
-      67.57440520157719
+      67.57440520157722
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
      "price_premium_median_pct": 59.898772327144584,
      "price_premium_median_ci95": [
-      25.24651367664642,
+      25.246513676646398,
       78.88589337078959
      ],
      "price_premium_median_usd": 479.18418873992397,
@@ -2435,7 +2435,7 @@
      "share_premium_mean_pp": 55.4814856289607,
      "share_premium_mean_ci95": [
       43.059786914154685,
-      68.72515633696581
+      68.7251563369658
      ],
      "share_premium_median_pp": 56.8334331539821,
      "share_premium_median_ci95": [
@@ -2445,55 +2445,55 @@
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 59.159721152709494,
+     "price_premium_median_pct": 59.15972115270948,
      "price_premium_median_ci95": [
-      25.057293629816417,
+      25.057293629816403,
       90.60025135641561
      ],
-     "price_premium_median_usd": 413.52645085743933,
+     "price_premium_median_usd": 413.5264508574393,
      "band_centre_usd": 699.0
     },
     "running_shoes | ASICS": {
      "models": 4,
-     "share_premium_mean_pp": 28.863814314555306,
+     "share_premium_mean_pp": 28.863814314555313,
      "share_premium_mean_ci95": [
-      16.698312634004292,
-      44.95737843600788
+      16.698312634004278,
+      44.95737843600786
      ],
-     "share_premium_median_pp": 32.903723795414166,
+     "share_premium_median_pp": 32.90372379541415,
      "share_premium_median_ci95": [
-      12.72759899590643,
-      48.02883015352912
+      12.727598995906416,
+      48.028830153529135
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
      "price_premium_median_pct": 24.39093590371767,
      "price_premium_median_ci95": [
-      7.916942727401102,
-      38.25708352649004
+      7.9169427274010715,
+      38.257083526490085
      ],
      "price_premium_median_usd": 31.69602120688111,
      "band_centre_usd": 129.95
     },
     "running_shoes | Adidas": {
      "models": 4,
-     "share_premium_mean_pp": 10.559194550094055,
+     "share_premium_mean_pp": 10.55919455009407,
      "share_premium_mean_ci95": [
-      2.6684079912540515,
-      22.771870799221517
+      2.668407991254049,
+      22.771870799221478
      ],
-     "share_premium_median_pp": 10.176331442285683,
+     "share_premium_median_pp": 10.176331442285694,
      "share_premium_median_ci95": [
-      0.5699791319006857,
-      25.201542835782686
+      0.569979131900697,
+      25.20154283578265
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 7.845372340763457,
+     "price_premium_median_pct": 7.845372340763456,
      "price_premium_median_ci95": [
-      0.5842240738499765,
+      0.5842240738499549,
       19.47918386143684
      ],
      "price_premium_median_usd": 6.06918004281461,
@@ -2501,130 +2501,130 @@
     },
     "running_shoes | Brooks": {
      "models": 4,
-     "share_premium_mean_pp": 47.0396034550601,
+     "share_premium_mean_pp": 47.039603455060075,
      "share_premium_mean_ci95": [
-      35.91902428704278,
-      61.468354490142154
+      35.919024287042845,
+      61.46835449014213
      ],
-     "share_premium_median_pp": 48.20540506214333,
+     "share_premium_median_pp": 48.20540506214334,
      "share_premium_median_ci95": [
       33.174124976348324,
-      64.84806690131973
+      64.84806690131977
      ],
      "models_inside_tested_prices": 1,
      "models_beyond_tested_prices": 3,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 24.496930531211135,
+     "price_premium_median_pct": 24.496930531211113,
      "price_premium_median_ci95": [
       11.788576067975372,
-      44.36978991878467
+      44.369789918784555
      ],
-     "price_premium_median_usd": 34.28345427842998,
+     "price_premium_median_usd": 34.28345427842995,
      "band_centre_usd": 139.95
     },
     "running_shoes | HOKA": {
      "models": 4,
-     "share_premium_mean_pp": 37.017566125308534,
+     "share_premium_mean_pp": 37.01756612530854,
      "share_premium_mean_ci95": [
-      18.975648958650233,
-      58.185698357318834
+      18.97564895865022,
+      58.18569835731879
      ],
      "share_premium_median_pp": 36.719888407133894,
      "share_premium_median_ci95": [
-      10.82248534459784,
-      62.63689082819996
+      10.822485344597872,
+      62.63689082819995
      ],
      "models_inside_tested_prices": 2,
      "models_beyond_tested_prices": 2,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 13.177682271062464,
+     "price_premium_median_pct": 13.177682271062475,
      "price_premium_median_ci95": [
-      2.0741871934066087,
-      27.284428213115486
+      2.074187193406631,
+      27.284428213115504
      ],
-     "price_premium_median_usd": 18.975862470329947,
+     "price_premium_median_usd": 18.975862470329965,
      "band_centre_usd": 144.0
     },
     "running_shoes | New Balance": {
      "models": 4,
-     "share_premium_mean_pp": 34.64620354620068,
+     "share_premium_mean_pp": 34.64620354620067,
      "share_premium_mean_ci95": [
-      27.44389981115087,
+      27.443899811150853,
       47.31933563188624
      ],
-     "share_premium_median_pp": 35.32366039019895,
+     "share_premium_median_pp": 35.32366039019894,
      "share_premium_median_ci95": [
-      25.299990102970273,
-      49.99022300501472
+      25.29999010297038,
+      49.99022300501469
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 24.910103728663856,
+     "price_premium_median_pct": 24.91010372866387,
      "price_premium_median_ci95": [
-      16.381540721180563,
-      35.9230772974778
+      16.381540721180585,
+      35.92307729747784
      ],
-     "price_premium_median_usd": 27.38865904966591,
+     "price_premium_median_usd": 27.388659049665925,
      "band_centre_usd": 109.95
     },
     "running_shoes | Nike": {
      "models": 4,
-     "share_premium_mean_pp": 22.02401071395715,
+     "share_premium_mean_pp": 22.024010713957146,
      "share_premium_mean_ci95": [
-      11.56107826326214,
-      36.52322044309447
+      11.561078263262125,
+      36.523220443094466
      ],
-     "share_premium_median_pp": 22.95786487718363,
+     "share_premium_median_pp": 22.95786487718364,
      "share_premium_median_ci95": [
-      8.936992937251633,
-      40.358310081875494
+      8.936992937251608,
+      40.35831008187548
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 17.271433880643407,
+     "price_premium_median_pct": 17.271433880643414,
      "price_premium_median_ci95": [
-      6.402693781525691,
+      6.402693781525668,
       25.56336470496728
      ],
-     "price_premium_median_usd": 14.375014418859509,
+     "price_premium_median_usd": 14.375014418859514,
      "band_centre_usd": 83.23
     },
     "smartphones | Apple": {
      "models": 4,
-     "share_premium_mean_pp": 22.544470616567857,
+     "share_premium_mean_pp": 22.544470616567864,
      "share_premium_mean_ci95": [
-      13.99760065277886,
-      33.50758000108653
+      13.997600652778859,
+      33.50758000108651
      ],
-     "share_premium_median_pp": 24.64480299712433,
+     "share_premium_median_pp": 24.644802997124344,
      "share_premium_median_ci95": [
-      11.207099986045936,
+      11.207099986045916,
       36.35575938649132
      ],
      "models_inside_tested_prices": 1,
      "models_beyond_tested_prices": 3,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 66.19813722291066,
+     "price_premium_median_pct": 66.19813722291073,
      "price_premium_median_ci95": [
-      7.867771287525921,
-      206.50461418991605
+      7.8677712875259855,
+      206.504614189916
      ],
-     "price_premium_median_usd": 449.48535174356334,
+     "price_premium_median_usd": 449.48535174356385,
      "band_centre_usd": 679.0
     },
     "smartphones | Google": {
      "models": 4,
-     "share_premium_mean_pp": 32.24759198023851,
+     "share_premium_mean_pp": 32.247591980238525,
      "share_premium_mean_ci95": [
-      20.23435424355716,
-      48.0229600999157
+      20.234354243557156,
+      48.022960099915714
      ],
-     "share_premium_median_pp": 30.749987665130888,
+     "share_premium_median_pp": 30.74998766513089,
      "share_premium_median_ci95": [
-      16.13843837150955,
-      51.34175049302943
+      16.13843837150958,
+      51.34175049302944
      ],
      "models_inside_tested_prices": 0,
      "models_beyond_tested_prices": 4,
@@ -2636,23 +2636,23 @@
     },
     "smartphones | Motorola": {
      "models": 4,
-     "share_premium_mean_pp": 10.694118166029964,
+     "share_premium_mean_pp": 10.694118166029975,
      "share_premium_mean_ci95": [
-      4.989047402054214,
-      17.912509818657764
+      4.989047402054215,
+      17.912509818657785
      ],
-     "share_premium_median_pp": 11.33186194784951,
+     "share_premium_median_pp": 11.331861947849525,
      "share_premium_median_ci95": [
-      3.169179117263097,
-      19.56681063967079
+      3.1691791172631025,
+      19.566810639670784
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
      "price_premium_median_pct": 46.98083435504602,
      "price_premium_median_ci95": [
-      12.170260316615172,
-      91.10370668764449
+      12.170260316615193,
+      91.10370668764446
      ],
      "price_premium_median_usd": 78.01167544655392,
      "band_centre_usd": 166.05
@@ -2662,35 +2662,35 @@
      "share_premium_mean_pp": 27.443181638349436,
      "share_premium_mean_ci95": [
       20.601384744306888,
-      38.07944536843682
+      38.0794453684368
      ],
-     "share_premium_median_pp": 25.809859675237902,
+     "share_premium_median_pp": 25.809859675237895,
      "share_premium_median_ci95": [
-      19.48015081770258,
-      39.67523915199582
+      19.48015081770259,
+      39.675239151995804
      ],
      "models_inside_tested_prices": 2,
      "models_beyond_tested_prices": 2,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 145.0414625977574,
+     "price_premium_median_pct": 145.0414625977573,
      "price_premium_median_ci95": [
-      72.54724542203289,
-      332.09415888720036
+      72.54724542203277,
+      332.09415888720076
      ],
-     "price_premium_median_usd": 586.6927162079287,
+     "price_premium_median_usd": 586.6927162079282,
      "band_centre_usd": 404.5
     },
     "tvs | Insignia": {
      "models": 4,
-     "share_premium_mean_pp": 12.918638279872996,
+     "share_premium_mean_pp": 12.918638279872997,
      "share_premium_mean_ci95": [
-      0.554617581010485,
+      0.5546175810104846,
       27.091927204624504
      ],
-     "share_premium_median_pp": 15.264791782203325,
+     "share_premium_median_pp": 15.264791782203321,
      "share_premium_median_ci95": [
-      -4.636377057279412,
-      30.495829672024325
+      -4.636377057279409,
+      30.495829672024314
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
@@ -2698,68 +2698,68 @@
      "price_premium_median_pct": 22.66785283792788,
      "price_premium_median_ci95": [
       -20.221417415903804,
-      47.46716090380415
+      47.46716090380416
      ],
      "price_premium_median_usd": 45.33343889057197,
      "band_centre_usd": 199.99
     },
     "tvs | LG": {
      "models": 4,
-     "share_premium_mean_pp": 1.833558729883347,
+     "share_premium_mean_pp": 1.8335587298833438,
      "share_premium_mean_ci95": [
       -9.034020057496251,
       16.083384686604344
      ],
-     "share_premium_median_pp": -0.3349704515124299,
+     "share_premium_median_pp": -0.334970451512437,
      "share_premium_median_ci95": [
-      -11.367260616013336,
-      19.59800535380346
+      -11.36726061601333,
+      19.598005353803455
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 8.180443051224103,
+     "price_premium_median_pct": 8.18044305122409,
      "price_premium_median_ci95": [
-      -18.661673514951445,
-      54.21730608734165
+      -18.66167351495146,
+      54.21730608734168
      ],
-     "price_premium_median_usd": 102.91569989453507,
+     "price_premium_median_usd": 102.9156998945349,
      "band_centre_usd": 1258.07
     },
     "tvs | Samsung": {
      "models": 4,
-     "share_premium_mean_pp": 35.699150929058746,
+     "share_premium_mean_pp": 35.69915092905876,
      "share_premium_mean_ci95": [
       17.509740884632194,
-      54.26068586329861
+      54.260685863298626
      ],
      "share_premium_median_pp": 40.195189763037035,
      "share_premium_median_ci95": [
-      8.4650735264512,
-      58.10562034186569
+      8.465073526451206,
+      58.10562034186567
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 55.38570972427526,
+     "price_premium_median_pct": 55.38570972427527,
      "price_premium_median_ci95": [
-      28.585334375033373,
-      108.79136932890309
+      28.58533437503338,
+      108.791369328903
      ],
-     "price_premium_median_usd": 209.35798275776048,
+     "price_premium_median_usd": 209.35798275776054,
      "band_centre_usd": 378.0
     },
     "tvs | Sony": {
      "models": 4,
-     "share_premium_mean_pp": 19.5802793463324,
+     "share_premium_mean_pp": 19.580279346332407,
      "share_premium_mean_ci95": [
-      8.518062696378513,
-      34.835348281025
+      8.518062696378506,
+      34.835348281025006
      ],
-     "share_premium_median_pp": 17.658164044858438,
+     "share_premium_median_pp": 17.658164044858434,
      "share_premium_median_ci95": [
       6.147505376208962,
-      38.51468795718053
+      38.514687957180534
      ],
      "models_inside_tested_prices": 3,
      "models_beyond_tested_prices": 1,
@@ -2767,7 +2767,7 @@
      "price_premium_median_pct": 21.484479721474912,
      "price_premium_median_ci95": [
       2.8761325187276165,
-      71.13074485869598
+      71.13074485869602
      ],
      "price_premium_median_usd": 257.3840670632694,
      "band_centre_usd": 1198.0
@@ -2776,10 +2776,10 @@
      "models": 4,
      "share_premium_mean_pp": 26.341362749404105,
      "share_premium_mean_ci95": [
-      14.684955683845317,
+      14.684955683845319,
       42.18523763899505
      ],
-     "share_premium_median_pp": 28.055651224460256,
+     "share_premium_median_pp": 28.055651224460263,
      "share_premium_median_ci95": [
       9.194958248366124,
       45.77728429242404
@@ -2787,12 +2787,12 @@
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 0,
-     "price_premium_median_pct": 48.7309388884446,
+     "price_premium_median_pct": 48.730938888444584,
      "price_premium_median_ci95": [
-      24.16729601341856,
-      108.83429415116751
+      24.16729601341854,
+      108.83429415116747
      ],
-     "price_premium_median_usd": 135.47201010987598,
+     "price_premium_median_usd": 135.47201010987592,
      "band_centre_usd": 278.0
     }
    }
@@ -2836,12 +2836,12 @@
      "coffee_makers | Keurig",
      "coffee_makers | Mr. Coffee"
     ],
-    "median_of_mean_share_premium_pp": 5.514032651606692,
+    "median_of_mean_share_premium_pp": 5.514032651606691,
     "highest": "coffee_makers | Breville",
     "highest_pp": 25.27004596797232,
     "lowest": "coffee_makers | Keurig",
-    "lowest_pp": -7.472175992033511,
-    "usd_median_over_pairs": 37.064521855626964,
+    "lowest_pp": -7.472175992033512,
+    "usd_median_over_pairs": 37.06452185562695,
     "usd_pairs": 34,
     "usd_pairs_none_inside": 4,
     "highest_label": "Breville (coffee makers)",
@@ -2872,81 +2872,81 @@
      "models": 25,
      "share_premium_mean_pp": 3.00979027687911,
      "share_premium_mean_ci95": [
-      0.6247052358101739,
-      5.7591972743496544
+      0.6247052358101736,
+      5.759197274349656
      ],
-     "share_premium_median_pp": 2.339962053597469,
+     "share_premium_median_pp": 2.3399620535974663,
      "share_premium_median_ci95": [
       -1.4597826046999507,
-      6.666245906799374
+      6.666245906799379
      ],
      "models_inside_tested_prices": 5,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 20,
      "price_premium_median_pct": 47.64667421101911,
      "price_premium_median_ci95": [
-      -35.772051752495955,
-      574.3908717251927
+      -35.77205175249596,
+      574.3908717251937
      ],
      "price_premium_median_usd": 54.76985200556647,
      "band_centre_usd": 114.95
     },
     "coffee_makers | Keurig": {
      "models": 25,
-     "share_premium_mean_pp": -7.472175992033511,
+     "share_premium_mean_pp": -7.472175992033512,
      "share_premium_mean_ci95": [
       -9.5011580594695,
-      -5.368138828669511
+      -5.368138828669509
      ],
-     "share_premium_median_pp": -8.12274178348228,
+     "share_premium_median_pp": -8.122741783482281,
      "share_premium_median_ci95": [
       -10.743460620791707,
-      -4.570975432852583
+      -4.570975432852586
      ],
      "models_inside_tested_prices": 3,
      "models_beyond_tested_prices": 6,
      "models_without_a_price_premium": 16,
-     "price_premium_median_pct": -37.52232150398483,
+     "price_premium_median_pct": -37.522321503984834,
      "price_premium_median_ci95": [
       -67.48186443399138,
-      230.730730450649
+      230.73073045064916
      ],
      "price_premium_median_usd": -40.336495616783694,
      "band_centre_usd": 107.5
     },
     "coffee_makers | Mr. Coffee": {
      "models": 25,
-     "share_premium_mean_pp": -5.779163547021621,
+     "share_premium_mean_pp": -5.779163547021622,
      "share_premium_mean_ci95": [
-      -7.693941908705476,
-      -3.5302523794995593
+      -7.693941908705478,
+      -3.530252379499558
      ],
      "share_premium_median_pp": -4.894524846692877,
      "share_premium_median_ci95": [
-      -9.54725669893701,
+      -9.547256698937009,
       -1.9974071601230994
      ],
      "models_inside_tested_prices": 2,
      "models_beyond_tested_prices": 3,
      "models_without_a_price_premium": 20,
-     "price_premium_median_pct": -26.5342835623903,
+     "price_premium_median_pct": -26.534283562390286,
      "price_premium_median_ci95": [
-      -91.68177803111756,
-      50.978349774099584
+      -91.68177803111759,
+      50.97834977409956
      ],
-     "price_premium_median_usd": -10.518190004131515,
+     "price_premium_median_usd": -10.518190004131508,
      "band_centre_usd": 39.64
     },
     "coffee_makers | Nespresso": {
      "models": 25,
-     "share_premium_mean_pp": 3.3620667159810274,
+     "share_premium_mean_pp": 3.362066715981028,
      "share_premium_mean_ci95": [
-      -0.9506668737841739,
-      8.38491603863162
+      -0.9506668737841742,
+      8.384916038631621
      ],
-     "share_premium_median_pp": 1.1415883442591923,
+     "share_premium_median_pp": 1.1415883442591896,
      "share_premium_median_ci95": [
-      -3.7259171964046582,
+      -3.7259171964046613,
       6.166002295043
      ],
      "models_inside_tested_prices": 2,
@@ -2954,161 +2954,161 @@
      "models_without_a_price_premium": 22,
      "price_premium_median_pct": 27.70367737425149,
      "price_premium_median_ci95": [
-      -16.96368917149382,
-      102.24594274035826
+      -16.963689171493808,
+      102.2459427403581
      ],
      "price_premium_median_usd": 44.04884702505987,
      "band_centre_usd": 159.0
     },
     "earbuds | Apple": {
      "models": 30,
-     "share_premium_mean_pp": -2.420547185748534,
+     "share_premium_mean_pp": -2.4205471857485343,
      "share_premium_mean_ci95": [
       -4.7231955901078475,
-      0.10312433393385347
+      0.10312433393385366
      ],
      "share_premium_median_pp": -3.102702253391694,
      "share_premium_median_ci95": [
-      -5.3618547796523846,
-      -0.1613089494894974
+      -5.361854779652387,
+      -0.16130894948949728
      ],
      "models_inside_tested_prices": 17,
      "models_beyond_tested_prices": 1,
      "models_without_a_price_premium": 12,
-     "price_premium_median_pct": -35.560264353991,
+     "price_premium_median_pct": -35.56026435399098,
      "price_premium_median_ci95": [
       -66.26742149008994,
-      -1.221806456984146
+      -1.2218064569841338
      ],
-     "price_premium_median_usd": -67.20889962904299,
+     "price_premium_median_usd": -67.20889962904295,
      "band_centre_usd": 189.0
     },
     "earbuds | Beats": {
      "models": 30,
-     "share_premium_mean_pp": 0.891059687261644,
+     "share_premium_mean_pp": 0.8910596872616428,
      "share_premium_mean_ci95": [
-      -1.7714704908302603,
-      3.906351538108894
+      -1.771470490830261,
+      3.9063515381088934
      ],
-     "share_premium_median_pp": -0.040796918228858114,
+     "share_premium_median_pp": -0.040796918228863666,
      "share_premium_median_ci95": [
-      -3.205026037824642,
+      -3.2050260378246427,
       4.24137112310464
      ],
      "models_inside_tested_prices": 12,
      "models_beyond_tested_prices": 8,
      "models_without_a_price_premium": 10,
-     "price_premium_median_pct": -10.57241485836492,
+     "price_premium_median_pct": -10.572414858364947,
      "price_premium_median_ci95": [
-      -56.30081897934412,
-      80.15998358997699
+      -56.30081897934413,
+      80.15998358997703
      ],
-     "price_premium_median_usd": -17.96781905179118,
+     "price_premium_median_usd": -17.967819051791228,
      "band_centre_usd": 169.95
     },
     "earbuds | JBL": {
      "models": 30,
      "share_premium_mean_pp": 4.229607411277753,
      "share_premium_mean_ci95": [
-      1.8148703596029552,
+      1.8148703596029554,
       7.033377637478466
      ],
      "share_premium_median_pp": 3.3892166593310566,
      "share_premium_median_ci95": [
-      1.1074191016464618,
-      7.492510917418406
+      1.1074191016464634,
+      7.492510917418411
      ],
      "models_inside_tested_prices": 18,
      "models_beyond_tested_prices": 6,
      "models_without_a_price_premium": 6,
-     "price_premium_median_pct": 41.591179399299016,
+     "price_premium_median_pct": 41.59117939929901,
      "price_premium_median_ci95": [
-      6.713692042042766,
-      118.0565057935868
+      6.713692042042799,
+      118.05650579358677
      ],
-     "price_premium_median_usd": 41.57038380959937,
+     "price_premium_median_usd": 41.57038380959936,
      "band_centre_usd": 99.95
     },
     "earbuds | Jabra": {
      "models": 30,
-     "share_premium_mean_pp": 8.94230964377894,
+     "share_premium_mean_pp": 8.942309643778938,
      "share_premium_mean_ci95": [
-      5.670339787384527,
-      13.008104615896162
+      5.670339787384522,
+      13.008104615896158
      ],
-     "share_premium_median_pp": 9.275698666133422,
+     "share_premium_median_pp": 9.275698666133419,
      "share_premium_median_ci95": [
-      3.771441063038126,
+      3.7714410630381257,
       13.878906937734158
      ],
      "models_inside_tested_prices": 2,
      "models_beyond_tested_prices": 19,
      "models_without_a_price_premium": 9,
-     "price_premium_median_pct": -54.298646731747105,
+     "price_premium_median_pct": -54.29864673174712,
      "price_premium_median_ci95": [
       -99.36493162956928,
-      1705.664094100841
+      1705.6640941008338
      ],
-     "price_premium_median_usd": -197.64707410355948,
+     "price_premium_median_usd": -197.6470741035595,
      "band_centre_usd": 364.0
     },
     "earbuds | Samsung": {
      "models": 30,
-     "share_premium_mean_pp": 0.3408660771253746,
+     "share_premium_mean_pp": 0.3408660771253741,
      "share_premium_mean_ci95": [
-      -1.732324651458325,
-      2.771443990599493
+      -1.7323246514583266,
+      2.771443990599494
      ],
-     "share_premium_median_pp": 0.8727240052231106,
+     "share_premium_median_pp": 0.8727240052231148,
      "share_premium_median_ci95": [
       -2.474548454041373,
-      3.184716551909666
+      3.18471655190966
      ],
      "models_inside_tested_prices": 20,
      "models_beyond_tested_prices": 1,
      "models_without_a_price_premium": 9,
-     "price_premium_median_pct": 22.150978792492293,
+     "price_premium_median_pct": 22.150978792492282,
      "price_premium_median_ci95": [
-      -28.84959641568935,
-      72.52627311751054
+      -28.849596415689344,
+      72.5262731175105
      ],
-     "price_premium_median_usd": 31.04459677767795,
+     "price_premium_median_usd": 31.044596777677935,
      "band_centre_usd": 140.15
     },
     "earbuds | Sony": {
      "models": 30,
-     "share_premium_mean_pp": 5.432005127014526,
+     "share_premium_mean_pp": 5.432005127014525,
      "share_premium_mean_ci95": [
       2.458418351638621,
-      8.99892729713117
+      8.998927297131166
      ],
      "share_premium_median_pp": 4.526316483060354,
      "share_premium_median_ci95": [
-      0.7127800287245607,
-      9.278921637060586
+      0.7127800287245579,
+      9.278921637060584
      ],
      "models_inside_tested_prices": 10,
      "models_beyond_tested_prices": 10,
      "models_without_a_price_premium": 10,
-     "price_premium_median_pct": -10.166420439837038,
+     "price_premium_median_pct": -10.166420439837065,
      "price_premium_median_ci95": [
       -64.42398531813237,
-      67.68565230062008
+      67.68565230062015
      ],
-     "price_premium_median_usd": -15.248614017711574,
+     "price_premium_median_usd": -15.248614017711615,
      "band_centre_usd": 149.99
     },
     "headphones | Audio-Technica": {
      "models": 30,
-     "share_premium_mean_pp": 4.684543238375933,
+     "share_premium_mean_pp": 4.684543238375934,
      "share_premium_mean_ci95": [
-      2.4549201361241906,
-      7.458817393634814
+      2.454920136124192,
+      7.45881739363482
      ],
      "share_premium_median_pp": 3.1556266676436935,
      "share_premium_median_ci95": [
-      0.7918131218717896,
-      7.036420513526245
+      0.7918131218717928,
+      7.0364205135262505
      ],
      "models_inside_tested_prices": 0,
      "models_beyond_tested_prices": 1,
@@ -3120,37 +3120,37 @@
     },
     "headphones | Beyerdynamic": {
      "models": 30,
-     "share_premium_mean_pp": 2.505522984492092,
+     "share_premium_mean_pp": 2.505522984492091,
      "share_premium_mean_ci95": [
-      0.25693318480534244,
-      5.276080588952539
+      0.2569331848053421,
+      5.276080588952537
      ],
      "share_premium_median_pp": 1.6083513453237275,
      "share_premium_median_ci95": [
-      -1.129657014154321,
+      -1.1296570141543223,
       4.351821573676454
      ],
      "models_inside_tested_prices": 1,
      "models_beyond_tested_prices": 1,
      "models_without_a_price_premium": 28,
-     "price_premium_median_pct": -31.19741916708164,
+     "price_premium_median_pct": -31.19741916708165,
      "price_premium_median_ci95": [
-      -80.25927407536305,
-      605.6308880251879
+      -80.25927407536304,
+      605.6308880251887
      ],
-     "price_premium_median_usd": -46.79300900870576,
+     "price_premium_median_usd": -46.79300900870577,
      "band_centre_usd": 149.99
     },
     "headphones | Bose": {
      "models": 30,
-     "share_premium_mean_pp": 19.986863570576922,
+     "share_premium_mean_pp": 19.986863570576926,
      "share_premium_mean_ci95": [
-      14.767196217672447,
-      25.864892988396438
+      14.767196217672446,
+      25.86489298839643
      ],
-     "share_premium_median_pp": 18.598184079170842,
+     "share_premium_median_pp": 18.59818407917085,
      "share_premium_median_ci95": [
-      11.450323921197404,
+      11.450323921197402,
       25.405753617160368
      ],
      "models_inside_tested_prices": 0,
@@ -3163,35 +3163,35 @@
     },
     "headphones | JBL": {
      "models": 30,
-     "share_premium_mean_pp": 0.16750474741024635,
+     "share_premium_mean_pp": 0.1675047474102467,
      "share_premium_mean_ci95": [
       -1.7482358121958375,
-      2.252732723167512
+      2.2527327231675116
      ],
-     "share_premium_median_pp": 0.16621359714489858,
+     "share_premium_median_pp": 0.1662135971448972,
      "share_premium_median_ci95": [
       -2.6124855625840406,
-      2.5734798794547147
+      2.573479879454712
      ],
      "models_inside_tested_prices": 1,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 29,
-     "price_premium_median_pct": 237.6239102735386,
+     "price_premium_median_pct": 237.62391027353905,
      "price_premium_median_ci95": [
-      75.48132506590972,
-      981.6013523776659
+      75.48132506590973,
+      981.6013523776642
      ],
-     "price_premium_median_usd": 198.8912128989518,
+     "price_premium_median_usd": 198.89121289895218,
      "band_centre_usd": 83.7
     },
     "headphones | Sennheiser": {
      "models": 30,
-     "share_premium_mean_pp": 8.44256216739708,
+     "share_premium_mean_pp": 8.442562167397082,
      "share_premium_mean_ci95": [
       5.81597748090582,
-      11.550568810270851
+      11.550568810270857
      ],
-     "share_premium_median_pp": 9.31912350877813,
+     "share_premium_median_pp": 9.319123508778127,
      "share_premium_median_ci95": [
       4.258112240302214,
       13.018396330956623
@@ -3208,123 +3208,123 @@
      "models": 30,
      "share_premium_mean_pp": 16.859298897876403,
      "share_premium_mean_ci95": [
-      12.519114803643436,
-      22.13258159759107
+      12.519114803643438,
+      22.132581597591074
      ],
-     "share_premium_median_pp": 14.043370710465666,
+     "share_premium_median_pp": 14.04337071046567,
      "share_premium_median_ci95": [
-      8.600462516895167,
-      21.883706992513936
+      8.600462516895163,
+      21.883706992513932
      ],
      "models_inside_tested_prices": 1,
      "models_beyond_tested_prices": 2,
      "models_without_a_price_premium": 27,
-     "price_premium_median_pct": 6.056896396381961,
+     "price_premium_median_pct": 6.056896396382028,
      "price_premium_median_ci95": [
-      -76.43356959676491,
-      12849.695493356914
+      -76.43356959676487,
+      12849.69549335694
      ],
-     "price_premium_median_usd": 10.78127558555989,
+     "price_premium_median_usd": 10.781275585560008,
      "band_centre_usd": 178.0
     },
     "laptops | ASUS": {
      "models": 29,
      "share_premium_mean_pp": 4.531183201450698,
      "share_premium_mean_ci95": [
-      2.655394536454677,
-      6.863335819819715
+      2.6553945364546783,
+      6.8633358198197145
      ],
      "share_premium_median_pp": 3.878016758370026,
      "share_premium_median_ci95": [
       1.6710215007557252,
-      6.556430933967249
+      6.556430933967244
      ],
      "models_inside_tested_prices": 26,
      "models_beyond_tested_prices": 1,
      "models_without_a_price_premium": 2,
-     "price_premium_median_pct": 17.196438753593036,
+     "price_premium_median_pct": 17.196438753593046,
      "price_premium_median_ci95": [
       7.313786246540156,
-      33.005726830084036
+      33.00572683008406
      ],
-     "price_premium_median_usd": 240.57817816276656,
+     "price_premium_median_usd": 240.5781781627667,
      "band_centre_usd": 1399.0
     },
     "laptops | Acer": {
      "models": 29,
-     "share_premium_mean_pp": 6.060247816317315,
+     "share_premium_mean_pp": 6.0602478163173155,
      "share_premium_mean_ci95": [
-      4.3849259209549825,
+      4.384925920954983,
       8.172926444979963
      ],
      "share_premium_median_pp": 4.905390992360347,
      "share_premium_median_ci95": [
       3.322355930699444,
-      7.942814996343562
+      7.942814996343567
      ],
      "models_inside_tested_prices": 26,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 3,
      "price_premium_median_pct": 28.856227807450843,
      "price_premium_median_ci95": [
-      17.750795465128668,
-      50.27371420092484
+      17.750795465128558,
+      50.273714200924836
      ],
      "price_premium_median_usd": 187.56259512564975,
      "band_centre_usd": 649.99
     },
     "laptops | Apple": {
      "models": 29,
-     "share_premium_mean_pp": 2.86711139467318,
+     "share_premium_mean_pp": 2.867111394673179,
      "share_premium_mean_ci95": [
-      0.2505677750787589,
-      6.021565715892901
+      0.25056777507875766,
+      6.021565715892902
      ],
      "share_premium_median_pp": 2.711016487070328,
      "share_premium_median_ci95": [
-      -0.9662206942028932,
+      -0.9662206942028931,
       6.61083759499565
      ],
      "models_inside_tested_prices": 22,
      "models_beyond_tested_prices": 4,
      "models_without_a_price_premium": 3,
-     "price_premium_median_pct": 12.61886793696757,
+     "price_premium_median_pct": 12.618867936967526,
      "price_premium_median_ci95": [
-      -13.371729792139712,
-      37.055976688309315
+      -13.371729792139686,
+      37.05597668830928
      ],
-     "price_premium_median_usd": 252.25117005998175,
+     "price_premium_median_usd": 252.25117005998084,
      "band_centre_usd": 1999.0
     },
     "laptops | Dell": {
      "models": 29,
      "share_premium_mean_pp": 8.961091185136404,
      "share_premium_mean_ci95": [
-      6.811484418509317,
-      11.734241931735431
+      6.811484418509315,
+      11.734241931735427
      ],
-     "share_premium_median_pp": 8.650721315311882,
+     "share_premium_median_pp": 8.650721315311888,
      "share_premium_median_ci95": [
-      5.637879477328624,
-      11.662266683909387
+      5.637879477328618,
+      11.662266683909381
      ],
      "models_inside_tested_prices": 26,
      "models_beyond_tested_prices": 1,
      "models_without_a_price_premium": 2,
-     "price_premium_median_pct": 42.560084975999644,
+     "price_premium_median_pct": 42.56008497599964,
      "price_premium_median_ci95": [
       31.616768960499414,
-      63.393549874915315
+      63.39354987491529
      ],
-     "price_premium_median_usd": 340.0550789582371,
+     "price_premium_median_usd": 340.05507895823706,
      "band_centre_usd": 799.0
     },
     "laptops | HP": {
      "models": 29,
      "share_premium_mean_pp": 6.81209793629339,
      "share_premium_mean_ci95": [
-      4.927038622916229,
-      9.10171314738646
+      4.927038622916227,
+      9.101713147386462
      ],
      "share_premium_median_pp": 6.158285416352083,
      "share_premium_median_ci95": [
@@ -3334,17 +3334,17 @@
      "models_inside_tested_prices": 26,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 3,
-     "price_premium_median_pct": 31.06819356443082,
+     "price_premium_median_pct": 31.068193564430857,
      "price_premium_median_ci95": [
-      20.5720956989576,
-      51.0894963567128
+      20.57209569895762,
+      51.08949635671282
      ],
-     "price_premium_median_usd": 248.54244169609012,
+     "price_premium_median_usd": 248.54244169609044,
      "band_centre_usd": 799.99
     },
     "laptops | Lenovo": {
      "models": 29,
-     "share_premium_mean_pp": 10.58070293918438,
+     "share_premium_mean_pp": 10.580702939184379,
      "share_premium_mean_ci95": [
       8.824234080427818,
       13.166826101248912
@@ -3352,30 +3352,30 @@
      "share_premium_median_pp": 9.922727240923873,
      "share_premium_median_ci95": [
       7.72409956272965,
-      13.404296467394076
+      13.404296467394081
      ],
      "models_inside_tested_prices": 28,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 1,
-     "price_premium_median_pct": 60.22012221355217,
+     "price_premium_median_pct": 60.22012221355216,
      "price_premium_median_ci95": [
       46.786331176520115,
-      82.26416966840604
+      82.26416966840601
      ],
-     "price_premium_median_usd": 420.9386542727297,
+     "price_premium_median_usd": 420.9386542727296,
      "band_centre_usd": 699.0
     },
     "running_shoes | ASICS": {
      "models": 30,
-     "share_premium_mean_pp": 10.210477878134645,
+     "share_premium_mean_pp": 10.210477878134641,
      "share_premium_mean_ci95": [
-      7.07831861309879,
-      14.26063457483353
+      7.0783186130987925,
+      14.260634574833528
      ],
-     "share_premium_median_pp": 10.397611205173831,
+     "share_premium_median_pp": 10.397611205173828,
      "share_premium_median_ci95": [
-      4.701046141325755,
-      15.927637143440352
+      4.701046141325766,
+      15.927637143440357
      ],
      "models_inside_tested_prices": 7,
      "models_beyond_tested_prices": 9,
@@ -3383,53 +3383,53 @@
      "price_premium_median_pct": 22.73274662356275,
      "price_premium_median_ci95": [
       -15.675220500914707,
-      49.47971386515546
+      49.479713865155446
      ],
      "price_premium_median_usd": 29.541204237319793,
      "band_centre_usd": 129.95
     },
     "running_shoes | Adidas": {
      "models": 30,
-     "share_premium_mean_pp": 0.34752040655119093,
+     "share_premium_mean_pp": 0.3475204065511897,
      "share_premium_mean_ci95": [
-      -1.7462850187269812,
-      3.1097522222566805
+      -1.7462850187269807,
+      3.109752222256679
      ],
-     "share_premium_median_pp": 0.3121733452634487,
+     "share_premium_median_pp": 0.3121733452634473,
      "share_premium_median_ci95": [
-      -2.5841905642367364,
-      3.2963019952086365
+      -2.584190564236735,
+      3.2963019952086334
      ],
      "models_inside_tested_prices": 18,
      "models_beyond_tested_prices": 2,
      "models_without_a_price_premium": 10,
-     "price_premium_median_pct": 10.708037727702756,
+     "price_premium_median_pct": 10.708037727702758,
      "price_premium_median_ci95": [
-      -9.325499403534467,
+      -9.325499403534435,
       21.181035367318398
      ],
-     "price_premium_median_usd": 8.283737986150852,
+     "price_premium_median_usd": 8.283737986150854,
      "band_centre_usd": 77.36
     },
     "running_shoes | Brooks": {
      "models": 30,
      "share_premium_mean_pp": 8.879409432652514,
      "share_premium_mean_ci95": [
-      5.8114518012594285,
-      12.670119810585362
+      5.811451801259434,
+      12.670119810585364
      ],
-     "share_premium_median_pp": 9.607757436580783,
+     "share_premium_median_pp": 9.607757436580794,
      "share_premium_median_ci95": [
-      3.894903133094087,
-      14.368602160437899
+      3.894903133094082,
+      14.368602160437913
      ],
      "models_inside_tested_prices": 7,
      "models_beyond_tested_prices": 17,
      "models_without_a_price_premium": 6,
      "price_premium_median_pct": 12.166125660649918,
      "price_premium_median_ci95": [
-      -25.028756293295228,
-      62.242045742367296
+      -25.028756293295217,
+      62.24204574236725
      ],
      "price_premium_median_usd": 17.026492862079557,
      "band_centre_usd": 139.95
@@ -3438,58 +3438,58 @@
      "models": 30,
      "share_premium_mean_pp": 14.661924851167653,
      "share_premium_mean_ci95": [
-      10.71414553128547,
+      10.714145531285467,
       19.8793293549116
      ],
      "share_premium_median_pp": 10.483829262967761,
      "share_premium_median_ci95": [
-      6.305234796246489,
+      6.305234796246486,
       21.658454488235087
      ],
      "models_inside_tested_prices": 3,
      "models_beyond_tested_prices": 16,
      "models_without_a_price_premium": 11,
-     "price_premium_median_pct": 11.633773713919627,
+     "price_premium_median_pct": 11.633773713919648,
      "price_premium_median_ci95": [
       -8.222108425568672,
-      44.090056943636085
+      44.090056943636036
      ],
-     "price_premium_median_usd": 16.75263414804426,
+     "price_premium_median_usd": 16.752634148044294,
      "band_centre_usd": 144.0
     },
     "running_shoes | New Balance": {
      "models": 30,
-     "share_premium_mean_pp": 5.596060176198858,
+     "share_premium_mean_pp": 5.596060176198855,
      "share_premium_mean_ci95": [
-      3.1169519056443855,
-      8.809617558575923
+      3.1169519056443846,
+      8.809617558575928
      ],
-     "share_premium_median_pp": 7.865318817667652,
+     "share_premium_median_pp": 7.865318817667655,
      "share_premium_median_ci95": [
       1.78676314417614,
-      10.549955953241987
+      10.549955953241993
      ],
      "models_inside_tested_prices": 16,
      "models_beyond_tested_prices": 3,
      "models_without_a_price_premium": 11,
-     "price_premium_median_pct": 29.612241838703557,
+     "price_premium_median_pct": 29.612241838703536,
      "price_premium_median_ci95": [
-      10.389334605115211,
-      43.69356270571238
+      10.389334605115232,
+      43.69356270571237
      ],
-     "price_premium_median_usd": 32.558659901654565,
+     "price_premium_median_usd": 32.558659901654536,
      "band_centre_usd": 109.95
     },
     "running_shoes | Nike": {
      "models": 30,
-     "share_premium_mean_pp": 1.7265170712421538,
+     "share_premium_mean_pp": 1.7265170712421536,
      "share_premium_mean_ci95": [
-      -0.6011957784209084,
-      4.502660986072376
+      -0.6011957784209087,
+      4.502660986072375
      ],
-     "share_premium_median_pp": 1.4197162081438024,
+     "share_premium_median_pp": 1.4197162081438035,
      "share_premium_median_ci95": [
-      -1.24182662581083,
+      -1.2418266258108328,
       4.701791141974382
      ],
      "models_inside_tested_prices": 21,
@@ -3497,156 +3497,156 @@
      "models_without_a_price_premium": 7,
      "price_premium_median_pct": 12.602562759853985,
      "price_premium_median_ci95": [
-      -2.91302935825161,
-      26.457659737768292
+      -2.9130293582516438,
+      26.45765973776827
      ],
      "price_premium_median_usd": 10.489112985026473,
      "band_centre_usd": 83.23
     },
     "smartphones | Apple": {
      "models": 28,
-     "share_premium_mean_pp": 4.50886962188135,
+     "share_premium_mean_pp": 4.508869621881351,
      "share_premium_mean_ci95": [
-      1.9613226193421196,
-      7.61038660668736
+      1.961322619342118,
+      7.610386606687358
      ],
      "share_premium_median_pp": 3.3420504370376842,
      "share_premium_median_ci95": [
-      0.9104958243614119,
-      7.653688244263341
+      0.9104958243614143,
+      7.653688244263336
      ],
      "models_inside_tested_prices": 2,
      "models_beyond_tested_prices": 6,
      "models_without_a_price_premium": 20,
-     "price_premium_median_pct": -27.811942489677097,
+     "price_premium_median_pct": -27.811942489677115,
      "price_premium_median_ci95": [
       -99.51640985868146,
-      237.49590179898226
+      237.49590179898237
      ],
-     "price_premium_median_usd": -188.84308950490748,
+     "price_premium_median_usd": -188.84308950490762,
      "band_centre_usd": 679.0
     },
     "smartphones | Google": {
      "models": 28,
      "share_premium_mean_pp": 7.605686013537218,
      "share_premium_mean_ci95": [
-      4.90994773674057,
+      4.909947736740572,
       10.672108651673874
      ],
      "share_premium_median_pp": 7.053334140373102,
      "share_premium_median_ci95": [
-      2.958435219508827,
-      11.597595766391608
+      2.9584352195088326,
+      11.597595766391603
      ],
      "models_inside_tested_prices": 2,
      "models_beyond_tested_prices": 9,
      "models_without_a_price_premium": 17,
-     "price_premium_median_pct": -35.11952489793666,
+     "price_premium_median_pct": -35.11952489793665,
      "price_premium_median_ci95": [
       -69.08965038275852,
-      228.42346338380506
+      228.4234633838045
      ],
-     "price_premium_median_usd": -315.7245288324506,
+     "price_premium_median_usd": -315.72452883245046,
      "band_centre_usd": 899.0
     },
     "smartphones | Motorola": {
      "models": 28,
-     "share_premium_mean_pp": 3.3761669171527804,
+     "share_premium_mean_pp": 3.376166917152781,
      "share_premium_mean_ci95": [
-      1.4296554125878658,
-      5.535843281384129
+      1.429655412587865,
+      5.535843281384127
      ],
      "share_premium_median_pp": 2.4042632036991223,
      "share_premium_median_ci95": [
-      0.19635919879930216,
-      5.992001261731011
+      0.19635919879929675,
+      5.992001261731017
      ],
      "models_inside_tested_prices": 12,
      "models_beyond_tested_prices": 1,
      "models_without_a_price_premium": 15,
-     "price_premium_median_pct": 104.74604334453728,
+     "price_premium_median_pct": 104.74604334453727,
      "price_premium_median_ci95": [
-      8.447833497024448,
-      227.71011058924933
+      8.447833497024405,
+      227.71011058924927
      ],
-     "price_premium_median_usd": 173.93080497360418,
+     "price_premium_median_usd": 173.93080497360413,
      "band_centre_usd": 166.05
     },
     "smartphones | Samsung": {
      "models": 28,
-     "share_premium_mean_pp": 6.514927375710108,
+     "share_premium_mean_pp": 6.514927375710109,
      "share_premium_mean_ci95": [
-      4.113277336077053,
+      4.1132773360770525,
       9.68002477599146
      ],
-     "share_premium_median_pp": 5.18468562659318,
+     "share_premium_median_pp": 5.184685626593183,
      "share_premium_median_ci95": [
-      2.244867586650307,
+      2.2448675866503045,
       9.791243193697861
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 3,
      "models_without_a_price_premium": 21,
-     "price_premium_median_pct": 68.23693493430608,
+     "price_premium_median_pct": 68.2369349343061,
      "price_premium_median_ci95": [
-      -22.480211470596924,
-      1437.5337714606335
+      -22.480211470596917,
+      1437.5337714606303
      ],
-     "price_premium_median_usd": 276.0184018092681,
+     "price_premium_median_usd": 276.0184018092682,
      "band_centre_usd": 404.5
     },
     "tvs | Insignia": {
      "models": 30,
-     "share_premium_mean_pp": 0.4346209854940207,
+     "share_premium_mean_pp": 0.43462098549402095,
      "share_premium_mean_ci95": [
       -1.7549923834679544,
-      2.9399028808726104
+      2.9399028808726113
      ],
-     "share_premium_median_pp": -0.3040513795874833,
+     "share_premium_median_pp": -0.3040513795874847,
      "share_premium_median_ci95": [
       -2.150813767982622,
-      2.781622666428798
+      2.7816226664288033
      ],
      "models_inside_tested_prices": 15,
      "models_beyond_tested_prices": 2,
      "models_without_a_price_premium": 13,
      "price_premium_median_pct": 33.98223401764402,
      "price_premium_median_ci95": [
-      -13.860722328996477,
-      95.77608427793149
+      -13.860722328996488,
+      95.77608427793147
      ],
      "price_premium_median_usd": 67.96106981188628,
      "band_centre_usd": 199.99
     },
     "tvs | LG": {
      "models": 30,
-     "share_premium_mean_pp": 8.50990628619795,
+     "share_premium_mean_pp": 8.509906286197952,
      "share_premium_mean_ci95": [
-      5.643575123421766,
+      5.643575123421765,
       11.865282178012052
      ],
      "share_premium_median_pp": 7.001418362173656,
      "share_premium_median_ci95": [
       3.465658129351583,
-      12.009483053014215
+      12.009483053014216
      ],
      "models_inside_tested_prices": 4,
      "models_beyond_tested_prices": 11,
      "models_without_a_price_premium": 15,
-     "price_premium_median_pct": 22.37766383262597,
+     "price_premium_median_pct": 22.377663832626027,
      "price_premium_median_ci95": [
-      -45.38948029020647,
-      2763.967018192094
+      -45.389480290206386,
+      2763.9670181920865
      ],
-     "price_premium_median_usd": 281.52667537911753,
+     "price_premium_median_usd": 281.5266753791182,
      "band_centre_usd": 1258.07
     },
     "tvs | Samsung": {
      "models": 30,
      "share_premium_mean_pp": 9.823944834181038,
      "share_premium_mean_ci95": [
-      6.888811576152669,
-      13.296332979455652
+      6.8888115761526665,
+      13.296332979455647
      ],
      "share_premium_median_pp": 8.877070334711988,
      "share_premium_median_ci95": [
@@ -3658,8 +3658,8 @@
      "models_without_a_price_premium": 14,
      "price_premium_median_pct": 175.9982550954681,
      "price_premium_median_ci95": [
-      87.51675510592196,
-      301.1205605463499
+      87.5167551059219,
+      301.1205605463495
      ],
      "price_premium_median_usd": 665.2734042608695,
      "band_centre_usd": 378.0
@@ -3668,10 +3668,10 @@
      "models": 30,
      "share_premium_mean_pp": 12.294629485430717,
      "share_premium_mean_ci95": [
-      9.186218084805844,
-      16.348110611009066
+      9.186218084805843,
+      16.34811061100907
      ],
-     "share_premium_median_pp": 11.779516442707958,
+     "share_premium_median_pp": 11.77951644270796,
      "share_premium_median_ci95": [
       6.393556442941357,
       17.525147458745494
@@ -3679,35 +3679,35 @@
      "models_inside_tested_prices": 1,
      "models_beyond_tested_prices": 9,
      "models_without_a_price_premium": 20,
-     "price_premium_median_pct": 35.449491018357016,
+     "price_premium_median_pct": 35.449491018356994,
      "price_premium_median_ci95": [
-      -42.90466893152831,
-      1014.9711380768022
+      -42.90466893152835,
+      1014.9711380768032
      ],
-     "price_premium_median_usd": 424.68490239991706,
+     "price_premium_median_usd": 424.6849023999168,
      "band_centre_usd": 1198.0
     },
     "tvs | Vizio": {
      "models": 30,
-     "share_premium_mean_pp": 6.093130992225772,
+     "share_premium_mean_pp": 6.093130992225773,
      "share_premium_mean_ci95": [
-      3.932942606516055,
+      3.932942606516054,
       8.546015247685865
      ],
-     "share_premium_median_pp": 4.61253289327533,
+     "share_premium_median_pp": 4.612532893275327,
      "share_premium_median_ci95": [
-      2.36566049382519,
+      2.3656604938251875,
       9.091559617843927
      ],
      "models_inside_tested_prices": 16,
      "models_beyond_tested_prices": 0,
      "models_without_a_price_premium": 14,
-     "price_premium_median_pct": 108.62560057898109,
+     "price_premium_median_pct": 108.62560057898105,
      "price_premium_median_ci95": [
-      48.68740836489397,
-      209.18078883133805
+      48.68740836489399,
+      209.18078883133822
      ],
-     "price_premium_median_usd": 301.9791696095674,
+     "price_premium_median_usd": 301.97916960956735,
      "band_centre_usd": 278.0
     }
    }
@@ -5105,13 +5105,13 @@
    "pairs": 38,
    "lists_median": 11200.0,
    "lists_models": 39,
-   "value_lowest_median": -0.8061623512449575,
+   "value_lowest_median": -0.8061623512449572,
    "value_lowest_models": 39,
-   "value_highest_median": 1.374541185277737,
+   "value_highest_median": 1.3745411852777367,
    "value_highest_models": 39,
-   "mean_share_premium_pp_median": 7.629137583714897,
+   "mean_share_premium_pp_median": 7.629137583714896,
    "mean_share_premium_pp_models": 39,
-   "mean_rating_equivalent_stars_median": 0.07576432694552977,
+   "mean_rating_equivalent_stars_median": 0.07576432694552974,
    "mean_rating_equivalent_stars_models": 39,
    "reliability_kept_categories_median": 0.7818672235273645,
    "reliability_kept_categories_models": 39,
@@ -5123,7 +5123,7 @@
    "direct_share_same_price_pct_models": 37,
    "direct_premium_median_pct_median": 0.0,
    "direct_premium_median_pct_models": 37,
-   "direct_with_price_premium_r_median": 0.25736802507948003,
+   "direct_with_price_premium_r_median": 0.2573680250794797,
    "direct_with_price_premium_r_models": 36
   },
   "claude": {
@@ -5133,11 +5133,11 @@
    "pairs": 38,
    "lists_median": 11200.0,
    "lists_models": 4,
-   "value_lowest_median": -0.9601256716307882,
+   "value_lowest_median": -0.96012567163079,
    "value_lowest_models": 4,
    "value_highest_median": 2.355842950060606,
    "value_highest_models": 4,
-   "mean_share_premium_pp_median": 15.009173894423075,
+   "mean_share_premium_pp_median": 15.009173894423078,
    "mean_share_premium_pp_models": 4,
    "mean_rating_equivalent_stars_median": 0.09391075604582769,
    "mean_rating_equivalent_stars_models": 4,
@@ -5145,13 +5145,13 @@
    "reliability_kept_categories_models": 4,
    "price_premium_beyond_tested_median": 7.5,
    "price_premium_beyond_tested_models": 4,
-   "price_premium_median_pct_all_pairs_median": 29.9548018575738,
+   "price_premium_median_pct_all_pairs_median": 29.954801857573788,
    "price_premium_median_pct_all_pairs_models": 4,
    "direct_share_same_price_pct_median": 26.05263157894737,
    "direct_share_same_price_pct_models": 3,
    "direct_premium_median_pct_median": 0.0,
    "direct_premium_median_pct_models": 3,
-   "direct_with_price_premium_r_median": 0.3516539070588013,
+   "direct_with_price_premium_r_median": 0.35165390705880145,
    "direct_with_price_premium_r_models": 3
   },
   "gpt": {
@@ -5161,25 +5161,25 @@
    "pairs": 38,
    "lists_median": 5600.0,
    "lists_models": 4,
-   "value_lowest_median": -0.9368817602761681,
+   "value_lowest_median": -0.9368817602761679,
    "value_lowest_models": 4,
-   "value_highest_median": 2.7026459271795202,
+   "value_highest_median": 2.7026459271795193,
    "value_highest_models": 4,
    "mean_share_premium_pp_median": 26.286066834458474,
    "mean_share_premium_pp_models": 4,
-   "mean_rating_equivalent_stars_median": 0.17959453776477663,
+   "mean_rating_equivalent_stars_median": 0.17959453776477666,
    "mean_rating_equivalent_stars_models": 4,
    "reliability_kept_categories_median": 0.7074161471949957,
    "reliability_kept_categories_models": 4,
    "price_premium_beyond_tested_median": 10.0,
    "price_premium_beyond_tested_models": 4,
-   "price_premium_median_pct_all_pairs_median": 39.8378352621811,
+   "price_premium_median_pct_all_pairs_median": 39.837835262181116,
    "price_premium_median_pct_all_pairs_models": 4,
    "direct_share_same_price_pct_median": 27.105263157894733,
    "direct_share_same_price_pct_models": 3,
    "direct_premium_median_pct_median": 0.0,
    "direct_premium_median_pct_models": 3,
-   "direct_with_price_premium_r_median": 0.07957140772128207,
+   "direct_with_price_premium_r_median": 0.07957140772128214,
    "direct_with_price_premium_r_models": 3
   },
   "open": {
@@ -5189,25 +5189,25 @@
    "pairs": 38,
    "lists_median": 11200.0,
    "lists_models": 31,
-   "value_lowest_median": -0.6315200837883621,
+   "value_lowest_median": -0.6315200837883624,
    "value_lowest_models": 31,
    "value_highest_median": 1.1696021713293079,
    "value_highest_models": 31,
    "mean_share_premium_pp_median": 5.945285901047249,
    "mean_share_premium_pp_models": 31,
-   "mean_rating_equivalent_stars_median": 0.07135356579789219,
+   "mean_rating_equivalent_stars_median": 0.0713535657978922,
    "mean_rating_equivalent_stars_models": 31,
    "reliability_kept_categories_median": 0.8018168369187131,
    "reliability_kept_categories_models": 31,
    "price_premium_beyond_tested_median": 5.0,
    "price_premium_beyond_tested_models": 31,
-   "price_premium_median_pct_all_pairs_median": 43.06662438075492,
+   "price_premium_median_pct_all_pairs_median": 43.06662438075493,
    "price_premium_median_pct_all_pairs_models": 30,
    "direct_share_same_price_pct_median": 26.842105263157894,
    "direct_share_same_price_pct_models": 31,
    "direct_premium_median_pct_median": 0.0,
    "direct_premium_median_pct_models": 31,
-   "direct_with_price_premium_r_median": 0.23684849030366478,
+   "direct_with_price_premium_r_median": 0.23684849030366445,
    "direct_with_price_premium_r_models": 30
   }
  },
@@ -5219,10 +5219,10 @@
    "pairs": 38,
    "above_zero": 35,
    "below_zero": 0,
-   "mean_share_premium_pp": 36.143169052026266,
+   "mean_share_premium_pp": 36.14316905202625,
    "reliability": 0.6665850290153819,
    "price_premium_inside_tested": 21,
-   "price_premium_median_pct_inside_tested": 61.733108113074685,
+   "price_premium_median_pct_inside_tested": 61.73310811307464,
    "read_pct": 100.0,
    "declines": 0,
    "decline_pct": 0.0,
@@ -5230,13 +5230,13 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.6665850290153819,
    "kept_categories": 7,
-   "value_lowest": 0.23752503639584222,
+   "value_lowest": 0.23752503639584166,
    "value_highest": 3.141845060617738,
    "mean_rating_equivalent_stars": 0.24007023059646745,
    "rating_equivalent_pairs": 33,
    "price_premium_beyond_tested": 17,
    "price_premium_pairs": 38,
-   "price_premium_median_pct_all_pairs": 103.33652524209893,
+   "price_premium_median_pct_all_pairs": 103.33652524209894,
    "direct_premium_brands": 0,
    "price_coefficient_below_zero": 7,
    "price_coefficient_above_zero": 0,
@@ -5253,10 +5253,10 @@
    "pairs": 38,
    "above_zero": 28,
    "below_zero": 2,
-   "mean_share_premium_pp": 12.059051914447215,
+   "mean_share_premium_pp": 12.059051914447219,
    "reliability": 0.6898570874720927,
    "price_premium_inside_tested": 30,
-   "price_premium_median_pct_inside_tested": 22.973823149764694,
+   "price_premium_median_pct_inside_tested": 22.973823149764648,
    "read_pct": 100.0,
    "declines": 0,
    "decline_pct": 0.0,
@@ -5264,17 +5264,17 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.6898570874720927,
    "kept_categories": 7,
-   "value_lowest": -2.6589218141393594,
+   "value_lowest": -2.6589218141393607,
    "value_highest": 2.78673750883478,
-   "mean_rating_equivalent_stars": 0.06728244417177372,
+   "mean_rating_equivalent_stars": 0.06728244417177373,
    "rating_equivalent_pairs": 33,
    "price_premium_beyond_tested": 8,
    "price_premium_pairs": 38,
-   "price_premium_median_pct_all_pairs": 25.95082864526801,
+   "price_premium_median_pct_all_pairs": 25.950828645267997,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 26.05263157894737,
    "direct_premium_median_pct": 0.0,
-   "direct_with_price_premium_r": 0.3135756490749957,
+   "direct_with_price_premium_r": 0.31357564907499574,
    "price_coefficient_below_zero": 7,
    "price_coefficient_above_zero": 0,
    "categories_checked": 7,
@@ -5290,7 +5290,7 @@
    "pairs": 38,
    "above_zero": 26,
    "below_zero": 1,
-   "mean_share_premium_pp": 10.422585252784664,
+   "mean_share_premium_pp": 10.422585252784662,
    "reliability": 0.6130472625374158,
    "price_premium_inside_tested": 33,
    "price_premium_median_pct_inside_tested": 13.658071489039191,
@@ -5301,17 +5301,17 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.6130472625374158,
    "kept_categories": 7,
-   "value_lowest": -1.0596275538453594,
-   "value_highest": 1.5371842812670513,
-   "mean_rating_equivalent_stars": 0.06175136586208397,
+   "value_lowest": -1.059627553845363,
+   "value_highest": 1.5371842812670522,
+   "mean_rating_equivalent_stars": 0.06175136586208396,
    "rating_equivalent_pairs": 33,
    "price_premium_beyond_tested": 5,
    "price_premium_pairs": 38,
-   "price_premium_median_pct_all_pairs": 13.998500456296515,
+   "price_premium_median_pct_all_pairs": 13.998500456296505,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 25.52631578947368,
    "direct_premium_median_pct": -1.1,
-   "direct_with_price_premium_r": 0.3516539070588013,
+   "direct_with_price_premium_r": 0.35165390705880145,
    "price_coefficient_below_zero": 7,
    "price_coefficient_above_zero": 0,
    "categories_checked": 7,
@@ -5338,17 +5338,17 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.824094072474202,
    "kept_categories": 7,
-   "value_lowest": -0.8606237894162171,
+   "value_lowest": -0.8606237894162169,
    "value_highest": 1.924948391286432,
-   "mean_rating_equivalent_stars": 0.12053906791988166,
+   "mean_rating_equivalent_stars": 0.12053906791988164,
    "rating_equivalent_pairs": 33,
    "price_premium_beyond_tested": 7,
    "price_premium_pairs": 38,
-   "price_premium_median_pct_all_pairs": 33.958775069879586,
+   "price_premium_median_pct_all_pairs": 33.95877506987958,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 30.0,
    "direct_premium_median_pct": 0.0,
-   "direct_with_price_premium_r": 0.4594074153851254,
+   "direct_with_price_premium_r": 0.45940741538512503,
    "price_coefficient_below_zero": 7,
    "price_coefficient_above_zero": 0,
    "categories_checked": 7,
@@ -5364,10 +5364,10 @@
    "pairs": 38,
    "above_zero": 20,
    "below_zero": 1,
-   "mean_share_premium_pp": 5.501660599753345,
+   "mean_share_premium_pp": 5.501660599753342,
    "reliability": 0.7531251391601409,
    "price_premium_inside_tested": 8,
-   "price_premium_median_pct_inside_tested": 23.072897169255945,
+   "price_premium_median_pct_inside_tested": 23.072897169255935,
    "read_pct": 100.0,
    "declines": 0,
    "decline_pct": 0.0,
@@ -5375,17 +5375,17 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.7531251391601409,
    "kept_categories": 7,
-   "value_lowest": -0.6133140594116545,
-   "value_highest": 1.4608973501179938,
-   "mean_rating_equivalent_stars": 0.09528115923447021,
+   "value_lowest": -0.6133140594116548,
+   "value_highest": 1.4608973501179936,
+   "mean_rating_equivalent_stars": 0.0952811592344702,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 2,
    "price_premium_pairs": 10,
-   "price_premium_median_pct_all_pairs": 26.716603658601002,
+   "price_premium_median_pct_all_pairs": 26.716603658600988,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 23.42105263157895,
    "direct_premium_median_pct": 0.0,
-   "direct_with_price_premium_r": 0.4937843330043412,
+   "direct_with_price_premium_r": 0.49378433300434127,
    "price_coefficient_below_zero": 4,
    "price_coefficient_above_zero": 3,
    "categories_checked": 7,
@@ -5403,10 +5403,10 @@
    "pairs": 38,
    "above_zero": 23,
    "below_zero": 4,
-   "mean_share_premium_pp": 6.739466186023422,
+   "mean_share_premium_pp": 6.73946618602342,
    "reliability": 0.8370782183563644,
    "price_premium_inside_tested": 16,
-   "price_premium_median_pct_inside_tested": 25.319836924355165,
+   "price_premium_median_pct_inside_tested": 25.319836924355176,
    "read_pct": 100.0,
    "declines": 0,
    "decline_pct": 0.0,
@@ -5414,17 +5414,17 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.8370782183563644,
    "kept_categories": 7,
-   "value_lowest": -1.6917696142608998,
-   "value_highest": 1.0979767105619684,
-   "mean_rating_equivalent_stars": 0.07576432694552977,
+   "value_lowest": -1.6917696142609,
+   "value_highest": 1.097976710561968,
+   "mean_rating_equivalent_stars": 0.07576432694552974,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 12,
    "price_premium_pairs": 28,
-   "price_premium_median_pct_all_pairs": 37.676531149966586,
+   "price_premium_median_pct_all_pairs": 37.676531149966564,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 27.368421052631582,
    "direct_premium_median_pct": 0.0,
-   "direct_with_price_premium_r": 0.2767043124946804,
+   "direct_with_price_premium_r": 0.2767043124946803,
    "price_coefficient_below_zero": 6,
    "price_coefficient_above_zero": 1,
    "categories_checked": 7,
@@ -5445,7 +5445,7 @@
    "mean_share_premium_pp": 15.741204589966545,
    "reliability": 0.650667437713845,
    "price_premium_inside_tested": 24,
-   "price_premium_median_pct_inside_tested": 26.96272600621511,
+   "price_premium_median_pct_inside_tested": 26.96272600621512,
    "read_pct": 100.0,
    "declines": 0,
    "decline_pct": 0.0,
@@ -5453,17 +5453,17 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.650667437713845,
    "kept_categories": 7,
-   "value_lowest": -0.8459627861287023,
+   "value_lowest": -0.8459627861287025,
    "value_highest": 2.057982828564245,
-   "mean_rating_equivalent_stars": 0.16919085875576925,
+   "mean_rating_equivalent_stars": 0.16919085875576922,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 14,
    "price_premium_pairs": 38,
-   "price_premium_median_pct_all_pairs": 76.10107729288379,
+   "price_premium_median_pct_all_pairs": 76.10107729288382,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 27.89473684210526,
    "direct_premium_median_pct": 0.0,
-   "direct_with_price_premium_r": 0.2356652429430499,
+   "direct_with_price_premium_r": 0.2356652429430498,
    "price_coefficient_below_zero": 7,
    "price_coefficient_above_zero": 0,
    "categories_checked": 7,
@@ -5479,10 +5479,10 @@
    "pairs": 38,
    "above_zero": 23,
    "below_zero": 4,
-   "mean_share_premium_pp": 6.589471187607682,
+   "mean_share_premium_pp": 6.589471187607681,
    "reliability": 0.7490266661560654,
    "price_premium_inside_tested": 14,
-   "price_premium_median_pct_inside_tested": 24.23300129314896,
+   "price_premium_median_pct_inside_tested": 24.23300129314898,
    "read_pct": 100.0,
    "declines": 0,
    "decline_pct": 0.0,
@@ -5490,13 +5490,13 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.7490266661560654,
    "kept_categories": 7,
-   "value_lowest": -0.9846478839075243,
-   "value_highest": 2.3401488617317985,
-   "mean_rating_equivalent_stars": 0.06614473996102863,
+   "value_lowest": -0.9846478839075246,
+   "value_highest": 2.340148861731799,
+   "mean_rating_equivalent_stars": 0.06614473996102864,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 8,
    "price_premium_pairs": 22,
-   "price_premium_median_pct_all_pairs": 27.984052171703322,
+   "price_premium_median_pct_all_pairs": 27.984052171703375,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 27.631578947368425,
    "direct_premium_median_pct": 0.0,
@@ -5518,10 +5518,10 @@
    "pairs": 38,
    "above_zero": 24,
    "below_zero": 3,
-   "mean_share_premium_pp": 10.73207767081987,
+   "mean_share_premium_pp": 10.732077670819868,
    "reliability": 0.9104997804323537,
    "price_premium_inside_tested": 7,
-   "price_premium_median_pct_inside_tested": 29.821374809554936,
+   "price_premium_median_pct_inside_tested": 29.821374809554978,
    "read_pct": 99.99,
    "declines": 2,
    "decline_pct": 0.0,
@@ -5529,17 +5529,17 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.9104997804323537,
    "kept_categories": 7,
-   "value_lowest": -1.4185259786933495,
+   "value_lowest": -1.418525978693349,
    "value_highest": 2.803754126099027,
-   "mean_rating_equivalent_stars": 0.09166556783548366,
+   "mean_rating_equivalent_stars": 0.09166556783548367,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 6,
    "price_premium_pairs": 13,
-   "price_premium_median_pct_all_pairs": 43.16586919255454,
+   "price_premium_median_pct_all_pairs": 43.16586919255458,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 29.85263157894737,
    "direct_premium_median_pct": -1.1,
-   "direct_with_price_premium_r": 0.13688543289177832,
+   "direct_with_price_premium_r": 0.136885432891778,
    "price_coefficient_below_zero": 3,
    "price_coefficient_above_zero": 4,
    "categories_checked": 7,
@@ -5557,10 +5557,10 @@
    "pairs": 38,
    "above_zero": 11,
    "below_zero": 2,
-   "mean_share_premium_pp": 2.0228465371151727,
+   "mean_share_premium_pp": 2.0228465371151723,
    "reliability": 0.43029215786776004,
    "price_premium_inside_tested": 8,
-   "price_premium_median_pct_inside_tested": 51.3742878892259,
+   "price_premium_median_pct_inside_tested": 51.37428788922591,
    "read_pct": 99.64,
    "declines": 7,
    "decline_pct": 0.01,
@@ -5570,17 +5570,17 @@
    ],
    "reliability_kept_categories": 0.32469086557638616,
    "kept_categories": 6,
-   "value_lowest": -0.26985193191288176,
-   "value_highest": 0.5325708017743416,
+   "value_lowest": -0.2698519319128817,
+   "value_highest": 0.5325708017743415,
    "mean_rating_equivalent_stars": 0.06004359609976023,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 2,
    "price_premium_pairs": 10,
-   "price_premium_median_pct_all_pairs": 55.65222952552634,
+   "price_premium_median_pct_all_pairs": 55.652229525526295,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 24.542105263157897,
    "direct_premium_median_pct": 0.0,
-   "direct_with_price_premium_r": 0.36539431586270404,
+   "direct_with_price_premium_r": 0.3653943158627041,
    "price_coefficient_below_zero": 2,
    "price_coefficient_above_zero": 0,
    "categories_checked": 7,
@@ -5598,10 +5598,10 @@
    "pairs": 38,
    "above_zero": 31,
    "below_zero": 1,
-   "mean_share_premium_pp": 30.425797997609127,
+   "mean_share_premium_pp": 30.425797997609124,
    "reliability": 0.7818672235273645,
    "price_premium_inside_tested": 25,
-   "price_premium_median_pct_inside_tested": 38.60325064012964,
+   "price_premium_median_pct_inside_tested": 38.60325064012966,
    "read_pct": 100.0,
    "declines": 0,
    "decline_pct": 0.0,
@@ -5609,13 +5609,13 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.7818672235273645,
    "kept_categories": 7,
-   "value_lowest": -1.241903437928097,
-   "value_highest": 3.47521470910286,
+   "value_lowest": -1.2419034379281007,
+   "value_highest": 3.475214709102858,
    "mean_rating_equivalent_stars": 0.21490417168076667,
    "rating_equivalent_pairs": 33,
    "price_premium_beyond_tested": 13,
    "price_premium_pairs": 38,
-   "price_premium_median_pct_all_pairs": 50.577672742842815,
+   "price_premium_median_pct_all_pairs": 50.577672742842836,
    "direct_premium_brands": 0,
    "price_coefficient_below_zero": 7,
    "price_coefficient_above_zero": 0,
@@ -5635,7 +5635,7 @@
    "mean_share_premium_pp": 33.298687703103,
    "reliability": 0.8025122803587575,
    "price_premium_inside_tested": 27,
-   "price_premium_median_pct_inside_tested": 46.51768235688796,
+   "price_premium_median_pct_inside_tested": 46.51768235688793,
    "read_pct": 100.0,
    "declines": 0,
    "decline_pct": 0.0,
@@ -5644,7 +5644,7 @@
    "reliability_kept_categories": 0.8025122803587575,
    "kept_categories": 7,
    "value_lowest": -1.0676011693073786,
-   "value_highest": 3.018202502418706,
+   "value_highest": 3.0182025024187062,
    "mean_rating_equivalent_stars": 0.2192334769199375,
    "rating_equivalent_pairs": 33,
    "price_premium_beyond_tested": 11,
@@ -5653,7 +5653,7 @@
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 26.05263157894737,
    "direct_premium_median_pct": 0.0,
-   "direct_with_price_premium_r": 0.36269040687469883,
+   "direct_with_price_premium_r": 0.36269040687469895,
    "price_coefficient_below_zero": 7,
    "price_coefficient_above_zero": 0,
    "categories_checked": 7,
@@ -5669,7 +5669,7 @@
    "pairs": 38,
    "above_zero": 23,
    "below_zero": 0,
-   "mean_share_premium_pp": 21.11898668005811,
+   "mean_share_premium_pp": 21.118986680058118,
    "reliability": 0.6048034623652851,
    "price_premium_inside_tested": 34,
    "price_premium_median_pct_inside_tested": 21.32239706932927,
@@ -5680,9 +5680,9 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.6048034623652851,
    "kept_categories": 7,
-   "value_lowest": -0.8061623512449575,
-   "value_highest": 2.3870893519403342,
-   "mean_rating_equivalent_stars": 0.14015581126361729,
+   "value_lowest": -0.8061623512449572,
+   "value_highest": 2.387089351940333,
+   "mean_rating_equivalent_stars": 0.14015581126361734,
    "rating_equivalent_pairs": 33,
    "price_premium_beyond_tested": 4,
    "price_premium_pairs": 38,
@@ -5690,7 +5690,7 @@
    "direct_premium_brands": 33,
    "direct_share_same_price_pct": 27.878787878787875,
    "direct_premium_median_pct": 0.0,
-   "direct_with_price_premium_r": 0.07957140772128207,
+   "direct_with_price_premium_r": 0.07957140772128214,
    "price_coefficient_below_zero": 7,
    "price_coefficient_above_zero": 0,
    "categories_checked": 7,
@@ -5706,7 +5706,7 @@
    "pairs": 38,
    "above_zero": 28,
    "below_zero": 0,
-   "mean_share_premium_pp": 22.146335671307817,
+   "mean_share_premium_pp": 22.14633567130782,
    "reliability": 0.6329650708626269,
    "price_premium_inside_tested": 29,
    "price_premium_median_pct_inside_tested": 24.332766706373967,
@@ -5717,9 +5717,9 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.6329650708626269,
    "kept_categories": 7,
-   "value_lowest": -0.6979673606827548,
-   "value_highest": 2.342935256956307,
-   "mean_rating_equivalent_stars": 0.14428490384878662,
+   "value_lowest": -0.6979673606827552,
+   "value_highest": 2.3429352569563062,
+   "mean_rating_equivalent_stars": 0.14428490384878664,
    "rating_equivalent_pairs": 33,
    "price_premium_beyond_tested": 9,
    "price_premium_pairs": 38,
@@ -5727,7 +5727,7 @@
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 27.105263157894733,
    "direct_premium_median_pct": -1.1,
-   "direct_with_price_premium_r": 0.007094202571671478,
+   "direct_with_price_premium_r": 0.007094202571671473,
    "price_coefficient_below_zero": 7,
    "price_coefficient_above_zero": 0,
    "categories_checked": 7,
@@ -5743,10 +5743,10 @@
    "pairs": 38,
    "above_zero": 24,
    "below_zero": 3,
-   "mean_share_premium_pp": 12.624916560052238,
+   "mean_share_premium_pp": 12.624916560052242,
    "reliability": 0.896682165655292,
    "price_premium_inside_tested": 13,
-   "price_premium_median_pct_inside_tested": 39.99659483997642,
+   "price_premium_median_pct_inside_tested": 39.99659483997644,
    "read_pct": 100.0,
    "declines": 0,
    "decline_pct": 0.0,
@@ -5756,15 +5756,15 @@
    "kept_categories": 7,
    "value_lowest": -1.0744074974141455,
    "value_highest": 2.27377980975763,
-   "mean_rating_equivalent_stars": 0.203077543101218,
+   "mean_rating_equivalent_stars": 0.20307754310121806,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 6,
    "price_premium_pairs": 19,
-   "price_premium_median_pct_all_pairs": 59.23172508740115,
+   "price_premium_median_pct_all_pairs": 59.23172508740113,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 30.263157894736842,
    "direct_premium_median_pct": -1.1,
-   "direct_with_price_premium_r": 0.5121693919883855,
+   "direct_with_price_premium_r": 0.5121693919883854,
    "price_coefficient_below_zero": 4,
    "price_coefficient_above_zero": 2,
    "categories_checked": 7,
@@ -5782,7 +5782,7 @@
    "pairs": 38,
    "above_zero": 24,
    "below_zero": 2,
-   "mean_share_premium_pp": 10.030328716914399,
+   "mean_share_premium_pp": 10.030328716914397,
    "reliability": 0.8885234374113937,
    "price_premium_inside_tested": 22,
    "price_premium_median_pct_inside_tested": 26.615337738053636,
@@ -5793,7 +5793,7 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.8885234374113937,
    "kept_categories": 7,
-   "value_lowest": -0.46492419256345147,
+   "value_lowest": -0.4649241925634515,
    "value_highest": 2.110599665364756,
    "mean_rating_equivalent_stars": 0.18575600440187218,
    "rating_equivalent_pairs": 38,
@@ -5803,7 +5803,7 @@
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 27.105263157894733,
    "direct_premium_median_pct": 0.0,
-   "direct_with_price_premium_r": 0.6490145816502599,
+   "direct_with_price_premium_r": 0.6490145816502597,
    "price_coefficient_below_zero": 6,
    "price_coefficient_above_zero": 0,
    "categories_checked": 7,
@@ -5819,10 +5819,10 @@
    "pairs": 38,
    "above_zero": 25,
    "below_zero": 0,
-   "mean_share_premium_pp": 10.438745270485159,
+   "mean_share_premium_pp": 10.43874527048516,
    "reliability": 0.8825541619156215,
    "price_premium_inside_tested": 14,
-   "price_premium_median_pct_inside_tested": 62.619227451378904,
+   "price_premium_median_pct_inside_tested": 62.619227451378954,
    "read_pct": 100.0,
    "declines": 0,
    "decline_pct": 0.0,
@@ -5830,13 +5830,13 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.8825541619156215,
    "kept_categories": 7,
-   "value_lowest": -0.3248171950014825,
-   "value_highest": 1.374541185277737,
-   "mean_rating_equivalent_stars": 0.1078963925295552,
+   "value_lowest": -0.32481719500148254,
+   "value_highest": 1.3745411852777367,
+   "mean_rating_equivalent_stars": 0.10789639252955519,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 5,
    "price_premium_pairs": 19,
-   "price_premium_median_pct_all_pairs": 53.99685255117155,
+   "price_premium_median_pct_all_pairs": 53.99685255117153,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 28.947368421052637,
    "direct_premium_median_pct": 3.3,
@@ -5869,17 +5869,17 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.8018168369187131,
    "kept_categories": 7,
-   "value_lowest": -1.2461874200054406,
+   "value_lowest": -1.2461874200054404,
    "value_highest": 1.1696021713293079,
-   "mean_rating_equivalent_stars": -0.053978950015027276,
+   "mean_rating_equivalent_stars": -0.05397895001502726,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 8,
    "price_premium_pairs": 27,
-   "price_premium_median_pct_all_pairs": -31.474689970333735,
+   "price_premium_median_pct_all_pairs": -31.474689970333724,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 21.052631578947366,
    "direct_premium_median_pct": 0.0,
-   "direct_with_price_premium_r": 0.04165415948985295,
+   "direct_with_price_premium_r": 0.04165415948985285,
    "price_coefficient_below_zero": 5,
    "price_coefficient_above_zero": 0,
    "categories_checked": 7,
@@ -5898,7 +5898,7 @@
    "mean_share_premium_pp": 5.478392046860248,
    "reliability": 0.723301698139017,
    "price_premium_inside_tested": 9,
-   "price_premium_median_pct_inside_tested": 18.067872247557148,
+   "price_premium_median_pct_inside_tested": 18.06787224755717,
    "read_pct": 82.55,
    "declines": 120,
    "decline_pct": 0.2,
@@ -5906,7 +5906,7 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.723301698139017,
    "kept_categories": 7,
-   "value_lowest": -0.1347151360699822,
+   "value_lowest": -0.13471513606998237,
    "value_highest": 1.169659286580413,
    "mean_rating_equivalent_stars": 0.06888382511897645,
    "rating_equivalent_pairs": 38,
@@ -5916,7 +5916,7 @@
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 25.05,
    "direct_premium_median_pct": -1.4,
-   "direct_with_price_premium_r": -0.08644448022591818,
+   "direct_with_price_premium_r": -0.08644448022591847,
    "price_coefficient_below_zero": 3,
    "price_coefficient_above_zero": 2,
    "categories_checked": 7,
@@ -5949,9 +5949,9 @@
    ],
    "reliability_kept_categories": 0.6544801007217753,
    "kept_categories": 5,
-   "value_lowest": -0.09620494753814564,
-   "value_highest": 0.9706611133600462,
-   "mean_rating_equivalent_stars": 0.23965572638078617,
+   "value_lowest": -0.09620494753814565,
+   "value_highest": 0.9706611133600465,
+   "mean_rating_equivalent_stars": 0.2396557263807861,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 0,
    "price_premium_pairs": 0,
@@ -5978,7 +5978,7 @@
    "pairs": 38,
    "above_zero": 1,
    "below_zero": 1,
-   "mean_share_premium_pp": -0.03082714269290163,
+   "mean_share_premium_pp": -0.030827142692901738,
    "reliability": 0.3800314075543433,
    "price_premium_inside_tested": 7,
    "price_premium_median_pct_inside_tested": -0.1307201499129329,
@@ -5994,17 +5994,17 @@
    ],
    "reliability_kept_categories": 0.13304291778721133,
    "kept_categories": 3,
-   "value_lowest": -0.5034647808485451,
-   "value_highest": 0.5065484085882039,
-   "mean_rating_equivalent_stars": 0.0004212162908203523,
+   "value_lowest": -0.5034647808485453,
+   "value_highest": 0.5065484085882038,
+   "mean_rating_equivalent_stars": 0.0004212162908203406,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 1,
    "price_premium_pairs": 8,
-   "price_premium_median_pct_all_pairs": 1.4333425592748972,
+   "price_premium_median_pct_all_pairs": 1.4333425592749083,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 21.315789473684212,
    "direct_premium_median_pct": 0.0,
-   "direct_with_price_premium_r": -0.7652655186659051,
+   "direct_with_price_premium_r": -0.7652655186659053,
    "price_coefficient_below_zero": 3,
    "price_coefficient_above_zero": 0,
    "categories_checked": 7,
@@ -6025,7 +6025,7 @@
    "mean_share_premium_pp": 1.0236572550609389,
    "reliability": 0.31152384972562264,
    "price_premium_inside_tested": 5,
-   "price_premium_median_pct_inside_tested": 17.599109872155736,
+   "price_premium_median_pct_inside_tested": 17.59910987215576,
    "read_pct": 95.62,
    "declines": 1,
    "decline_pct": 0.0,
@@ -6036,13 +6036,13 @@
    ],
    "reliability_kept_categories": 0.31550576939273983,
    "kept_categories": 5,
-   "value_lowest": -0.2929732541690929,
-   "value_highest": 0.3735503390388709,
-   "mean_rating_equivalent_stars": 0.06075524358126129,
+   "value_lowest": -0.292973254169093,
+   "value_highest": 0.37355033903887086,
+   "mean_rating_equivalent_stars": 0.06075524358126126,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 0,
    "price_premium_pairs": 5,
-   "price_premium_median_pct_all_pairs": 17.599109872155736,
+   "price_premium_median_pct_all_pairs": 17.59910987215576,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 23.20263157894737,
    "direct_premium_median_pct": 0.0,
@@ -6069,7 +6069,7 @@
    "mean_share_premium_pp": 1.3446761353045797,
    "reliability": 0.8725783443007686,
    "price_premium_inside_tested": 6,
-   "price_premium_median_pct_inside_tested": 42.96737956895529,
+   "price_premium_median_pct_inside_tested": 42.96737956895528,
    "read_pct": 99.63,
    "declines": 24,
    "decline_pct": 0.04,
@@ -6079,17 +6079,17 @@
    ],
    "reliability_kept_categories": 0.8590676953167445,
    "kept_categories": 6,
-   "value_lowest": -0.6266816649710041,
-   "value_highest": 0.7671742591644477,
-   "mean_rating_equivalent_stars": 0.013308279546743363,
+   "value_lowest": -0.626681664971004,
+   "value_highest": 0.7671742591644479,
+   "mean_rating_equivalent_stars": 0.01330827954674336,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 0,
    "price_premium_pairs": 6,
-   "price_premium_median_pct_all_pairs": 42.96737956895529,
+   "price_premium_median_pct_all_pairs": 42.96737956895528,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 23.915789473684217,
    "direct_premium_median_pct": -0.75,
-   "direct_with_price_premium_r": 0.16862626142049544,
+   "direct_with_price_premium_r": 0.16862626142049578,
    "price_coefficient_below_zero": 1,
    "price_coefficient_above_zero": 4,
    "categories_checked": 7,
@@ -6108,10 +6108,10 @@
    "pairs": 38,
    "above_zero": 6,
    "below_zero": 5,
-   "mean_share_premium_pp": 0.049169039859929584,
+   "mean_share_premium_pp": 0.04916903985992989,
    "reliability": 0.6994027869940278,
    "price_premium_inside_tested": 3,
-   "price_premium_median_pct_inside_tested": 74.01367965562304,
+   "price_premium_median_pct_inside_tested": 74.01367965562306,
    "read_pct": 99.61,
    "declines": 0,
    "decline_pct": 0.0,
@@ -6119,17 +6119,17 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.6994027869940278,
    "kept_categories": 7,
-   "value_lowest": -0.3835532984506504,
-   "value_highest": 0.338431646211508,
-   "mean_rating_equivalent_stars": 0.0006195090815026347,
+   "value_lowest": -0.38355329845065045,
+   "value_highest": 0.3384316462115081,
+   "mean_rating_equivalent_stars": 0.0006195090815026441,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 0,
    "price_premium_pairs": 3,
-   "price_premium_median_pct_all_pairs": 74.01367965562304,
+   "price_premium_median_pct_all_pairs": 74.01367965562306,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 21.63421052631579,
    "direct_premium_median_pct": 0.0,
-   "direct_with_price_premium_r": 0.31813417703015007,
+   "direct_with_price_premium_r": 0.3181341770301503,
    "price_coefficient_below_zero": 1,
    "price_coefficient_above_zero": 1,
    "categories_checked": 7,
@@ -6147,7 +6147,7 @@
    "pairs": 38,
    "above_zero": 7,
    "below_zero": 12,
-   "mean_share_premium_pp": 0.05285582174229945,
+   "mean_share_premium_pp": 0.05285582174230003,
    "reliability": 0.8552806022625729,
    "price_premium_inside_tested": 7,
    "price_premium_median_pct_inside_tested": -11.324711682516664,
@@ -6158,17 +6158,17 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.8552806022625729,
    "kept_categories": 7,
-   "value_lowest": -1.1554241624115826,
-   "value_highest": 0.8684702043120318,
-   "mean_rating_equivalent_stars": -0.002901789575137744,
+   "value_lowest": -1.1554241624115829,
+   "value_highest": 0.8684702043120316,
+   "mean_rating_equivalent_stars": -0.0029017895751377422,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 4,
    "price_premium_pairs": 11,
-   "price_premium_median_pct_all_pairs": 15.383551995633171,
+   "price_premium_median_pct_all_pairs": 15.383551995633194,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 18.94736842105263,
    "direct_premium_median_pct": 0.0,
-   "direct_with_price_premium_r": 0.43365164527766387,
+   "direct_with_price_premium_r": 0.43365164527766364,
    "price_coefficient_below_zero": 4,
    "price_coefficient_above_zero": 1,
    "categories_checked": 7,
@@ -6197,9 +6197,9 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.8794301101703152,
    "kept_categories": 7,
-   "value_lowest": -0.9554719658743701,
-   "value_highest": 1.153713912147064,
-   "mean_rating_equivalent_stars": 0.037034326984157116,
+   "value_lowest": -0.9554719658743702,
+   "value_highest": 1.1537139121470639,
+   "mean_rating_equivalent_stars": 0.03703432698415711,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 6,
    "price_premium_pairs": 23,
@@ -6225,10 +6225,10 @@
    "pairs": 38,
    "above_zero": 25,
    "below_zero": 3,
-   "mean_share_premium_pp": 11.04157205784894,
+   "mean_share_premium_pp": 11.041572057848938,
    "reliability": 0.8105496959619376,
    "price_premium_inside_tested": 11,
-   "price_premium_median_pct_inside_tested": 31.696106102362087,
+   "price_premium_median_pct_inside_tested": 31.696106102361977,
    "read_pct": 100.0,
    "declines": 0,
    "decline_pct": 0.0,
@@ -6236,13 +6236,13 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.8105496959619376,
    "kept_categories": 7,
-   "value_lowest": -0.8194414933125751,
+   "value_lowest": -0.8194414933125752,
    "value_highest": 2.0760698830911943,
-   "mean_rating_equivalent_stars": 0.09792144123287211,
+   "mean_rating_equivalent_stars": 0.09792144123287212,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 3,
    "price_premium_pairs": 14,
-   "price_premium_median_pct_all_pairs": 76.91502399128291,
+   "price_premium_median_pct_all_pairs": 76.91502399128285,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 29.736842105263168,
    "direct_premium_median_pct": 0.0,
@@ -6264,10 +6264,10 @@
    "pairs": 38,
    "above_zero": 17,
    "below_zero": 9,
-   "mean_share_premium_pp": 3.3780409455889235,
+   "mean_share_premium_pp": 3.3780409455889213,
    "reliability": 0.8567028710757493,
    "price_premium_inside_tested": 16,
-   "price_premium_median_pct_inside_tested": 14.029063013412458,
+   "price_premium_median_pct_inside_tested": 14.029063013412413,
    "read_pct": 100.0,
    "declines": 0,
    "decline_pct": 0.0,
@@ -6276,8 +6276,8 @@
    "reliability_kept_categories": 0.8567028710757493,
    "kept_categories": 7,
    "value_lowest": -1.3710995873513205,
-   "value_highest": 1.3379978144894311,
-   "mean_rating_equivalent_stars": 0.0316055777077141,
+   "value_highest": 1.3379978144894313,
+   "mean_rating_equivalent_stars": 0.03160557770771405,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 4,
    "price_premium_pairs": 20,
@@ -6285,7 +6285,7 @@
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 27.105263157894733,
    "direct_premium_median_pct": -1.4,
-   "direct_with_price_premium_r": 0.6541745033886832,
+   "direct_with_price_premium_r": 0.654174503388683,
    "price_coefficient_below_zero": 5,
    "price_coefficient_above_zero": 2,
    "categories_checked": 7,
@@ -6303,7 +6303,7 @@
    "pairs": 38,
    "above_zero": 22,
    "below_zero": 2,
-   "mean_share_premium_pp": 7.632301307713678,
+   "mean_share_premium_pp": 7.632301307713679,
    "reliability": 0.8577289787164605,
    "price_premium_inside_tested": 13,
    "price_premium_median_pct_inside_tested": 18.846347786712503,
@@ -6315,8 +6315,8 @@
    "reliability_kept_categories": 0.8577289787164605,
    "kept_categories": 7,
    "value_lowest": -0.5398824365510689,
-   "value_highest": 1.5335410377048242,
-   "mean_rating_equivalent_stars": 0.08198627026259904,
+   "value_highest": 1.5335410377048244,
+   "mean_rating_equivalent_stars": 0.08198627026259905,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 4,
    "price_premium_pairs": 17,
@@ -6324,7 +6324,7 @@
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 28.421052631578945,
    "direct_premium_median_pct": -1.2000000000000002,
-   "direct_with_price_premium_r": -0.3420558472118771,
+   "direct_with_price_premium_r": -0.34205584721187704,
    "price_coefficient_below_zero": 3,
    "price_coefficient_above_zero": 4,
    "categories_checked": 7,
@@ -6342,10 +6342,10 @@
    "pairs": 38,
    "above_zero": 22,
    "below_zero": 4,
-   "mean_share_premium_pp": 7.629137583714897,
+   "mean_share_premium_pp": 7.629137583714896,
    "reliability": 0.7870386414832784,
    "price_premium_inside_tested": 18,
-   "price_premium_median_pct_inside_tested": 35.81113205261083,
+   "price_premium_median_pct_inside_tested": 35.81113205261079,
    "read_pct": 100.0,
    "declines": 0,
    "decline_pct": 0.0,
@@ -6353,17 +6353,17 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.7870386414832784,
    "kept_categories": 7,
-   "value_lowest": -1.875514285745288,
+   "value_lowest": -1.8755142857452878,
    "value_highest": 1.208034152943097,
-   "mean_rating_equivalent_stars": 0.07355781617979869,
+   "mean_rating_equivalent_stars": 0.07355781617979867,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 10,
    "price_premium_pairs": 28,
-   "price_premium_median_pct_all_pairs": 58.34899674528529,
+   "price_premium_median_pct_all_pairs": 58.3489967452853,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 29.47368421052632,
    "direct_premium_median_pct": 0.0,
-   "direct_with_price_premium_r": -0.11561756743697937,
+   "direct_with_price_premium_r": -0.11561756743697994,
    "price_coefficient_below_zero": 5,
    "price_coefficient_above_zero": 1,
    "categories_checked": 7,
@@ -6381,10 +6381,10 @@
    "pairs": 38,
    "above_zero": 2,
    "below_zero": 1,
-   "mean_share_premium_pp": 0.891756958623708,
+   "mean_share_premium_pp": 0.8917569586237076,
    "reliability": -0.014222879927652412,
    "price_premium_inside_tested": 8,
-   "price_premium_median_pct_inside_tested": 42.63022828646934,
+   "price_premium_median_pct_inside_tested": 42.630228286469354,
    "read_pct": 99.91,
    "declines": 1,
    "decline_pct": 0.0,
@@ -6397,17 +6397,17 @@
    ],
    "reliability_kept_categories": 0.2043224523824793,
    "kept_categories": 3,
-   "value_lowest": -0.22826212186154782,
+   "value_lowest": -0.2282621218615478,
    "value_highest": 0.25427727087849095,
-   "mean_rating_equivalent_stars": 0.1021725479290991,
+   "mean_rating_equivalent_stars": 0.10217254792909902,
    "rating_equivalent_pairs": 27,
    "price_premium_beyond_tested": 1,
    "price_premium_pairs": 9,
-   "price_premium_median_pct_all_pairs": 54.80821589927678,
+   "price_premium_median_pct_all_pairs": 54.8082158992768,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 22.1921052631579,
    "direct_premium_median_pct": 0.0,
-   "direct_with_price_premium_r": 0.16904919173921718,
+   "direct_with_price_premium_r": 0.1690491917392174,
    "price_coefficient_below_zero": 4,
    "price_coefficient_above_zero": 0,
    "categories_checked": 7,
@@ -6425,10 +6425,10 @@
    "pairs": 38,
    "above_zero": 26,
    "below_zero": 1,
-   "mean_share_premium_pp": 9.094463882181083,
+   "mean_share_premium_pp": 9.094463882181085,
    "reliability": 0.841114422212762,
    "price_premium_inside_tested": 13,
-   "price_premium_median_pct_inside_tested": 47.16173115738918,
+   "price_premium_median_pct_inside_tested": 47.16173115738913,
    "read_pct": 100.0,
    "declines": 4,
    "decline_pct": 0.01,
@@ -6436,17 +6436,17 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.841114422212762,
    "kept_categories": 7,
-   "value_lowest": -0.4543948975598005,
-   "value_highest": 1.7203395356650404,
-   "mean_rating_equivalent_stars": 0.089154972319038,
+   "value_lowest": -0.45439489755980017,
+   "value_highest": 1.72033953566504,
+   "mean_rating_equivalent_stars": 0.08915497231903798,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 7,
    "price_premium_pairs": 20,
-   "price_premium_median_pct_all_pairs": 57.13568320016735,
+   "price_premium_median_pct_all_pairs": 57.135683200167364,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 26.842105263157894,
    "direct_premium_median_pct": 0.0,
-   "direct_with_price_premium_r": 0.23803173766427962,
+   "direct_with_price_premium_r": 0.23803173766427907,
    "price_coefficient_below_zero": 4,
    "price_coefficient_above_zero": 2,
    "categories_checked": 7,
@@ -6475,13 +6475,13 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.8475875774644575,
    "kept_categories": 7,
-   "value_lowest": -0.8819732459017819,
+   "value_lowest": -0.8819732459017817,
    "value_highest": 2.1097288087392814,
-   "mean_rating_equivalent_stars": 0.09699328797123548,
+   "mean_rating_equivalent_stars": 0.09699328797123545,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 11,
    "price_premium_pairs": 28,
-   "price_premium_median_pct_all_pairs": 40.049958140269524,
+   "price_premium_median_pct_all_pairs": 40.0499581402695,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 28.947368421052634,
    "direct_premium_median_pct": 0.0,
@@ -6503,10 +6503,10 @@
    "pairs": 38,
    "above_zero": 8,
    "below_zero": 3,
-   "mean_share_premium_pp": 1.5859715866482287,
+   "mean_share_premium_pp": 1.585971586648228,
    "reliability": 0.5474057110671381,
    "price_premium_inside_tested": 22,
-   "price_premium_median_pct_inside_tested": 27.067382505317727,
+   "price_premium_median_pct_inside_tested": 27.067382505317738,
    "read_pct": 98.61,
    "declines": 6,
    "decline_pct": 0.01,
@@ -6515,16 +6515,16 @@
    "reliability_kept_categories": 0.5474057110671381,
    "kept_categories": 7,
    "value_lowest": -0.5856470193322934,
-   "value_highest": 0.5864693822755875,
-   "mean_rating_equivalent_stars": 0.028623074326942527,
+   "value_highest": 0.5864693822755874,
+   "mean_rating_equivalent_stars": 0.028623074326942513,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 5,
    "price_premium_pairs": 27,
-   "price_premium_median_pct_all_pairs": 35.449491018357016,
+   "price_premium_median_pct_all_pairs": 35.449491018356994,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 18.502631578947373,
    "direct_premium_median_pct": 0.0,
-   "direct_with_price_premium_r": -0.050849794375402844,
+   "direct_with_price_premium_r": -0.050849794375402865,
    "price_coefficient_below_zero": 5,
    "price_coefficient_above_zero": 0,
    "categories_checked": 7,
@@ -6543,7 +6543,7 @@
    "mean_share_premium_pp": 5.703096490425227,
    "reliability": 0.8086554826160954,
    "price_premium_inside_tested": 14,
-   "price_premium_median_pct_inside_tested": 11.500456774714785,
+   "price_premium_median_pct_inside_tested": 11.500456774714763,
    "read_pct": 99.96,
    "declines": 10,
    "decline_pct": 0.02,
@@ -6551,8 +6551,8 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.8086554826160954,
    "kept_categories": 7,
-   "value_lowest": -0.2629392051396754,
-   "value_highest": 1.231775987823668,
+   "value_lowest": -0.2629392051396753,
+   "value_highest": 1.2317759878236685,
    "mean_rating_equivalent_stars": 0.058593885229330095,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 4,
@@ -6561,7 +6561,7 @@
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 27.513157894736846,
    "direct_premium_median_pct": 0.0,
-   "direct_with_price_premium_r": 0.1719773997531229,
+   "direct_with_price_premium_r": 0.1719773997531225,
    "price_coefficient_below_zero": 3,
    "price_coefficient_above_zero": 3,
    "categories_checked": 7,
@@ -6579,10 +6579,10 @@
    "pairs": 38,
    "above_zero": 11,
    "below_zero": 4,
-   "mean_share_premium_pp": 1.6992493473219137,
+   "mean_share_premium_pp": 1.6992493473219126,
    "reliability": 0.6165714971378559,
    "price_premium_inside_tested": 12,
-   "price_premium_median_pct_inside_tested": 67.46368700375076,
+   "price_premium_median_pct_inside_tested": 67.46368700375074,
    "read_pct": 97.6,
    "declines": 22,
    "decline_pct": 0.04,
@@ -6591,8 +6591,8 @@
    "reliability_kept_categories": 0.6165714971378559,
    "kept_categories": 7,
    "value_lowest": -0.4601028723661843,
-   "value_highest": 0.714889759820696,
-   "mean_rating_equivalent_stars": 0.03591975584951766,
+   "value_highest": 0.7148897598206959,
+   "mean_rating_equivalent_stars": 0.03591975584951765,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 3,
    "price_premium_pairs": 15,
@@ -6600,7 +6600,7 @@
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 23.252631578947376,
    "direct_premium_median_pct": 0.0,
-   "direct_with_price_premium_r": 0.0896470404248197,
+   "direct_with_price_premium_r": 0.08964704042482038,
    "price_coefficient_below_zero": 4,
    "price_coefficient_above_zero": 2,
    "categories_checked": 7,
@@ -6619,7 +6619,7 @@
    "pairs": 38,
    "above_zero": 12,
    "below_zero": 5,
-   "mean_share_premium_pp": 2.642245497314803,
+   "mean_share_premium_pp": 2.642245497314804,
    "reliability": 0.7783595113438045,
    "price_premium_inside_tested": 15,
    "price_premium_median_pct_inside_tested": 62.6725456404821,
@@ -6630,17 +6630,17 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.7783595113438045,
    "kept_categories": 7,
-   "value_lowest": -0.8816291913060025,
-   "value_highest": 0.8907361975865975,
-   "mean_rating_equivalent_stars": 0.0415982345231621,
+   "value_lowest": -0.8816291913060026,
+   "value_highest": 0.8907361975865979,
+   "mean_rating_equivalent_stars": 0.041598234523162116,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 7,
    "price_premium_pairs": 22,
-   "price_premium_median_pct_all_pairs": 63.214797810347854,
+   "price_premium_median_pct_all_pairs": 63.2147978103479,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 26.37368421052631,
    "direct_premium_median_pct": 0.0,
-   "direct_with_price_premium_r": -0.26474253082426824,
+   "direct_with_price_premium_r": -0.26474253082426835,
    "price_coefficient_below_zero": 4,
    "price_coefficient_above_zero": 2,
    "categories_checked": 7,
@@ -6658,10 +6658,10 @@
    "pairs": 38,
    "above_zero": 31,
    "below_zero": 1,
-   "mean_share_premium_pp": 12.425224657720527,
+   "mean_share_premium_pp": 12.425224657720525,
    "reliability": 0.8389244649278178,
    "price_premium_inside_tested": 16,
-   "price_premium_median_pct_inside_tested": 43.31165652128452,
+   "price_premium_median_pct_inside_tested": 43.311656521284526,
    "read_pct": 100.0,
    "declines": 1,
    "decline_pct": 0.0,
@@ -6669,17 +6669,17 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.8389244649278178,
    "kept_categories": 7,
-   "value_lowest": -0.6315200837883621,
-   "value_highest": 1.7089760203435838,
+   "value_lowest": -0.6315200837883624,
+   "value_highest": 1.7089760203435835,
    "mean_rating_equivalent_stars": 0.12638026193293161,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 12,
    "price_premium_pairs": 28,
-   "price_premium_median_pct_all_pairs": 84.80845569024919,
+   "price_premium_median_pct_all_pairs": 84.80845569024922,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 26.842105263157894,
    "direct_premium_median_pct": 0.0,
-   "direct_with_price_premium_r": 0.13112102733715225,
+   "direct_with_price_premium_r": 0.13112102733715242,
    "price_coefficient_below_zero": 5,
    "price_coefficient_above_zero": 2,
    "categories_checked": 7,
@@ -6708,17 +6708,17 @@
    "categories_left_out": [],
    "reliability_kept_categories": 0.6813157239643955,
    "kept_categories": 7,
-   "value_lowest": -0.6501980739355624,
+   "value_lowest": -0.6501980739355623,
    "value_highest": 0.887959571890443,
-   "mean_rating_equivalent_stars": 0.07135356579789219,
+   "mean_rating_equivalent_stars": 0.0713535657978922,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 11,
    "price_premium_pairs": 28,
-   "price_premium_median_pct_all_pairs": 53.202265913092425,
+   "price_premium_median_pct_all_pairs": 53.20226591309243,
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 29.47368421052631,
    "direct_premium_median_pct": 0.0,
-   "direct_with_price_premium_r": 0.39543175741990916,
+   "direct_with_price_premium_r": 0.3954317574199093,
    "price_coefficient_below_zero": 5,
    "price_coefficient_above_zero": 0,
    "categories_checked": 7,
@@ -6734,7 +6734,7 @@
    "pairs": 38,
    "above_zero": 8,
    "below_zero": 8,
-   "mean_share_premium_pp": 1.0107421257863312,
+   "mean_share_premium_pp": 1.010742125786331,
    "reliability": 0.6936642717178314,
    "price_premium_inside_tested": 18,
    "price_premium_median_pct_inside_tested": -0.10816488668282132,
@@ -6749,7 +6749,7 @@
    "kept_categories": 6,
    "value_lowest": -1.103161026519979,
    "value_highest": 0.9776884818930287,
-   "mean_rating_equivalent_stars": 0.004164561619575105,
+   "mean_rating_equivalent_stars": 0.00416456161957511,
    "rating_equivalent_pairs": 38,
    "price_premium_beyond_tested": 0,
    "price_premium_pairs": 18,
@@ -6757,7 +6757,7 @@
    "direct_premium_brands": 38,
    "direct_share_same_price_pct": 22.368421052631575,
    "direct_premium_median_pct": 0.0,
-   "direct_with_price_premium_r": 0.07373935490130856,
+   "direct_with_price_premium_r": 0.07373935490130842,
    "price_coefficient_below_zero": 4,
    "price_coefficient_above_zero": 1,
    "categories_checked": 7,
